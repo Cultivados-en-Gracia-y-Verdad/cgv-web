@@ -169,8 +169,8 @@ permanecen fuera de Git.
 
 ### Avisos por correo al enviar un formulario
 
-El servicio remoto puede enviar un aviso transaccional cuando un Mensajero pulsa
-«Enviar para revisión». La entrega del formulario no falla si el correo no está
+El servicio remoto puede enviar un aviso transaccional cuando un Mensajero o
+autor de un artículo pulsa «Enviar para revisión». La entrega del formulario no falla si el correo no está
 disponible. Para activarlo, primero habilita Cloudflare Email Sending y valida el
 dominio remitente; después configura `NOTIFICATION_EMAIL` y `NOTIFICATION_FROM`
 como variables del Worker. La vinculación se llama `EMAIL`. Los envíos repetidos

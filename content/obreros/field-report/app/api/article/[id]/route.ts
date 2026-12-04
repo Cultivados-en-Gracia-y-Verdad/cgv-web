@@ -6,6 +6,15 @@ const json=(body:unknown,status=200)=>Response.json(body,{status,headers:{'Cache
 const text=(value:unknown,max=30000)=>typeof value==='string'&&value.length<=max;
 
 async function read(){const row=await env.DB!.prepare('SELECT payload,version FROM reports WHERE id = ?').bind('main').first<{payload:string;version:number}>();return row?{data:JSON.parse(row.payload),version:row.version}:{data:initialData(),version:0};}
+async function notifySubmission(id:string,article:Article){
+ if(!env.EMAIL||!env.NOTIFICATION_EMAIL||!env.NOTIFICATION_FROM)return;
+ const escape=(value:string)=>value.replace(/[<>&"']/g,character=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;',"'":'&#39;'}[character]!));
+ const author=article.authorName.trim()||`Autor ${id}`,title=article.title.trim()||`Artículo ${id}`;
+ const subject=`Artículo enviado para revisión: ${title.replace(/[\r\n]+/g,' ')}`;
+ const text=`${author} envió “${title}” para revisión.\n\nAbre la aplicación administrativa Mensajeros CGV, pulsa “Actualizar respuestas” y entra en “Artículo del mes”.`;
+ const html=`<p><strong>${escape(author)}</strong> envió <strong>${escape(title)}</strong> para revisión.</p><p>Abre la aplicación administrativa Mensajeros CGV, pulsa <strong>Actualizar respuestas</strong> y entra en <strong>Artículo del mes</strong>.</p>`;
+ await env.EMAIL.send({to:env.NOTIFICATION_EMAIL,from:{email:env.NOTIFICATION_FROM,name:'Formularios CGV'},subject,text,html});
+}
 
 export async function GET(req:Request,{params}:{params:Promise<{id:string}>}){
  const {id}=await params;if(await participantAccess(req)!==id)return noAccess();
@@ -26,10 +35,11 @@ export async function PUT(req:Request,{params}:{params:Promise<{id:string}>}){
  for(let attempt=0;attempt<3;attempt++){
   const current=await read();const versions=current.data.articleVersions||{};if((versions[id]||0)!==input.version)return json({error:'El artículo cambió en otra ventana. Recarga antes de guardar.'},409);
   const existing=(current.data.articles||[]).find((item:Article)=>item.id===id);if(!existing)return noAccess();
+  const contentChanged=['authorName','authorRole','month','title','excerpt','body','imageId','imageAlt'].some(field=>existing[field as keyof Article]!==article[field as keyof Article]);const previouslySubmitted=existing.status==='Enviado para revisión';
   const now=new Date().toISOString();const saved:Article={...article,status:input.submit?'Enviado para revisión':'Borrador',submittedAt:input.submit?now:(article.submittedAt||'')};
   current.data.articles=[...(current.data.articles||[]).filter((item:Article)=>item.id!==id),saved];current.data.articleVersions={...versions,[id]:input.version!+1};
   const result=await env.DB!.prepare('UPDATE reports SET payload = ?, version = ?, updated_at = ? WHERE id = ? AND version = ?').bind(JSON.stringify(current.data),current.version+1,now,'main',current.version).run();
-  if(result.meta.changes)return json({article:saved,version:input.version!+1,savedAt:now});
+  if(result.meta.changes){if(input.submit&&(contentChanged||!previouslySubmitted))try{await notifySubmission(id,saved);}catch(error){console.error('Article submission notification failed',error);}return json({article:saved,version:input.version!+1,savedAt:now});}
  }
  return json({error:'No se pudo guardar porque hubo otro cambio. Inténtalo de nuevo.'},409);
 }

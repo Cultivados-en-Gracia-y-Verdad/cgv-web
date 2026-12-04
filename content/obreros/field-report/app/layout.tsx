@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./participant.css";
+import "./article.css";
 import "./demo.css";
 
 export const metadata: Metadata = {
-  title: "Mensajeros CGV — Ministerio y apoyo",
-  description: "Conoce y apoya a los Mensajeros de CGV que sirven en ministerio.",
+  title: "Formularios CGV",
+  description: "Formularios privados para Mensajeros y autores invitados de CGV.",
   referrer: "no-referrer",
   icons: {
     icon: "/favicon.ico",

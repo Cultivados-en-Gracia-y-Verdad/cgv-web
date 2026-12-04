@@ -6,6 +6,8 @@ import { imagesDir, readSnapshot, websiteRoot } from './local-data-lib.mjs';
 const { data, manifest } = await readSnapshot();
 const contentRoot = path.join(websiteRoot, 'content', 'mensajeros');
 const imageRoot = path.join(websiteRoot, 'static', 'img', 'mensajeros');
+const articleContentRoot = path.join(websiteRoot, 'content', 'articulos');
+const articleImageRoot = path.join(websiteRoot, 'static', 'img', 'articulos');
 const marker = '.generated-by-field-report';
 
 async function resetGenerated(directory) {
@@ -71,6 +73,8 @@ for (const profile of profiles) {
     );
   }
 }
+const articles=Object.values(data.publishedArticles||{}).filter(article=>article.publishedAt);
+for(const article of articles){if(article.imageId){const info=requireImageInfo(article.imageId,article.id,'imagen del artículo');requiredSources.set(path.join(imagesDir,info.filename),`${article.id}: ${info.filename}`);}}
 
 const missingSources = [];
 for (const [sourcePath, label] of requiredSources) {
@@ -92,6 +96,8 @@ if (missingSources.length > 0) {
 
 await resetGenerated(contentRoot);
 await resetGenerated(imageRoot);
+await resetGenerated(articleContentRoot);
+await resetGenerated(articleImageRoot);
 await fs.writeFile(
   path.join(contentRoot, '_index.md'),
   '---\ntitle: "Mensajeros CGV"\ntype: "mensajeros"\ndescription: "Conoce a los graduados de CGV que sirven a tiempo completo, sus ministerios y las formas de apoyarlos."\nbanner: "img/group4.jpeg"\nbanner_alt: "Mensajeros y estudiantes de CGV"\n---\n',
@@ -179,7 +185,11 @@ for (const profile of profiles) {
   );
 }
 
+await fs.writeFile(path.join(articleContentRoot,'_index.md'),'---\ntitle: "Artículo del mes"\ntype: "articulos"\ndescription: "Reflexiones mensuales de Mensajeros y autores invitados de CGV."\n---\n');
+for(const article of articles){const slug=(article.month+'-'+article.id.toLowerCase()).replace(/[^a-z0-9-]/g,'-'),articleDir=path.join(articleContentRoot,slug),publicImageDir=path.join(articleImageRoot,article.id.toLowerCase());await fs.mkdir(articleDir,{recursive:true});await fs.mkdir(publicImageDir,{recursive:true});let heroImage='';if(article.imageId){const info=requireImageInfo(article.imageId,article.id,'imagen del artículo');await fs.copyFile(path.join(imagesDir,info.filename),path.join(publicImageDir,info.filename));heroImage=`/img/articulos/${article.id.toLowerCase()}/${info.filename}`;}const frontMatter={title:article.title,type:'articulos',layout:'single',url:`/articulos/${slug}/`,articleId:article.id,authorName:article.authorName,authorRole:article.authorRole,month:article.month,description:article.excerpt,excerpt:article.excerpt,body:article.body,heroImage,heroImageAlt:article.imageAlt,publishedAt:article.publishedAt,date:`${article.month}-01T12:00:00-04:00`};await fs.writeFile(path.join(articleDir,'index.md'),JSON.stringify(frontMatter,null,2)+'\n');}
+
 console.log(`${profiles.length} perfiles públicos preparados en content/mensajeros/.`);
+console.log(`${articles.length} artículos públicos preparados en content/articulos/.`);
 console.log(
   'Solo se generaron datos aprobados. Revisa los cambios y luego usa Git para publicar el sitio.',
 );

@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Locale }}">
+{{ $publicOrigin := strings.TrimSuffix "/" (.Site.Params.public_site_origin | default "https://www.discipuladocgv.org") }}
+<head>{{ partial "headers.html" . }}{{ partial "custom_headers.html" . }}<link rel="canonical" href="{{ printf "%s%s" $publicOrigin .RelPermalink }}">{{ with .Params.heroImage }}<meta property="og:image" content="{{ printf "%s%s" $publicOrigin . }}"><meta name="twitter:image" content="{{ printf "%s%s" $publicOrigin . }}">{{ end }}</head>
+<body><div id="all">{{ partial "top.html" . }}{{ partial "nav.html" . }}
+<main class="article-page"><nav class="article-breadcrumb"><a href="/">Inicio</a><span>/</span><a href="/articulos/">Artículo del mes</a></nav><header><p class="articles-eyebrow">{{ .Date | time.Format "January 2006" }}</p><h1>{{ .Title }}</h1><p class="article-deck">{{ .Params.excerpt }}</p><p class="article-byline">Por <strong>{{ .Params.authorName }}</strong>{{ with .Params.authorRole }} · {{ . }}{{ end }}</p></header>{{ with .Params.heroImage }}<figure class="article-hero"><img src="{{ . | safeURL }}" alt="{{ $.Params.heroImageAlt }}"><figcaption>{{ $.Params.heroImageAlt }}</figcaption></figure>{{ end }}<article class="article-body"><p>{{ .Params.body | htmlEscape | replaceRE "(?:\r?\n){2,}" "</p><p>" | safeHTML }}</p></article><footer><a href="/articulos/">← Ver todos los artículos</a><span>CGV · Cultivados en Gracia y Verdad</span></footer></main>
+{{ partial "footer.html" . }}</div>{{ partial "scripts.html" . }}</body></html>

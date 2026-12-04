@@ -97,6 +97,11 @@ enableRobotsTXT = true
     weight = 7
 
 [[menu.main]]
+    name = "Artículos"
+    url = "/articulos/"
+    weight = 6
+
+[[menu.main]]
     name = "Participa"
     identifier = "participa"
     url = "/contacto/"
@@ -156,7 +161,7 @@ enableRobotsTXT = true
     defaultKeywords = ["CGV", "Cultivados en Gracia y Verdad", "Discipulado CGV", "discipulado bíblico", "currículo bíblico", "formación bíblica", "iglesia local", "Centros de Capacitación"]
     mainSections = ["blog"]
     defaultDescription = "Discipulado CGV ayuda a iglesias locales mediante formación bíblica seria, discipulado intencional, currículo y acompañamiento dentro del contexto de la iglesia local."
-    custom_css = ["css/custom_style.css", "css/mensajeros.css"]
+    custom_css = ["css/custom_style.css", "css/mensajeros.css", "css/articles.css"]
     twitter_site = ""
     default_sharing_image = "img/cgv-logo.jpg"
     enableGoogleMaps = false

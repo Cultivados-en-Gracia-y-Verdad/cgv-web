@@ -17,6 +17,9 @@ The user asked for:
 - An optional “Apoya mi trabajo” section: upload an existing donation QR image and add a funding URL and message.
 - An administrator who can review everyone, publish public profiles, prepare private individual printable reports, and export Excel-compatible CSV files.
 - A shareable JPG demonstration with fictional data.
+- An “Artículo del mes” workflow for Mensajeros or invited external authors:
+  one private writing link, one principal image, administrator review, and a
+  separately approved public snapshot for the CGV website.
 
 The current hosted app is at https://field-report-workspace.calmnorth2.chatgpt.site
 The public, fictional demonstration is at https://field-report-workspace.calmnorth2.chatgpt.site/demo
@@ -126,10 +129,11 @@ Para preparar el sitio público después de revisar y publicar perfiles:
 4. Ejecuta Hugo localmente y revisa los perfiles.
 5. Añade a Git únicamente los archivos públicos generados y los cambios de código.
 
-`site:prepare` lee exclusivamente `perfiles-publicados.csv` y
-`fotos-publicadas.csv`. No copia años, notas internas, estados de revisión,
+`site:prepare` lee exclusivamente `perfiles-publicados.csv`,
+`fotos-publicadas.csv` y `articulos-publicados.csv`. No copia años, notas internas, estados de revisión,
 fuentes privadas ni enlaces personales. Las páginas resultantes usan URLs como
-`https://discipuladocgv.org/mensajeros/P01/`.
+`https://discipuladocgv.org/mensajeros/P01/` y
+`https://discipuladocgv.org/articulos/2026-12-a001/`.
 
 Los enlaces privados para completar el formulario todavía requieren el servicio
 de formularios accesible desde Internet. Configura `PUBLIC_FORM_ORIGIN` en ese
@@ -216,10 +220,12 @@ This is not a plain static site and needs its Worker for saving and uploads.
 Main files:
 - app/field-report.tsx: administrator interface, reports, invitations, CSV exports.
 - app/participant.tsx: participant flow with five steps, photos, and funding QR.
+- app/article-editor.tsx: private monthly-article editor for invited authors.
 - app/model.ts: shared types, defaults, Spanish statuses, CSV serialization.
 - app/access.ts: HMAC links, admin cookie, scoped participant authorization.
 - app/api/report/route.ts: administrator read/save.
 - app/api/participant/[id]/route.ts: personal read/save/submit.
+- app/api/article/[id]/route.ts: isolated article read/save/submit API.
 - app/api/images/route.ts and app/api/images/[id]/route.ts: scoped R2 uploads/read.
 - app/api/invitations/route.ts: administrator-only invitation generation.
 - app/administrar/[token]/route.ts: administrator link to HttpOnly cookie.

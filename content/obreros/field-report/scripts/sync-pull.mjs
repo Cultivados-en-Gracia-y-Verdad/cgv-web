@@ -9,6 +9,7 @@ const imageMap=new Map(Object.entries(state.remoteToLocal||{}));
 const editable=['name','role','location','city','country','commendingChurch','commendingChurchUrl','bio','summary','prayerRequests','graduationYear','fundingLabel','fundingUrl','fundingImageId','doctrinalAccepted','doctrinalAcceptedAt'];
 const annualContent=annual=>JSON.stringify(['activities','results','measure','value','units','story','challenges','lessons','source'].map(key=>annual?.[key]||''));
 let changedPeople=0;
+let changedArticles=0;
 
 for(const remotePerson of remote.data.people){
  const remotePersonVersion=remote.data.personVersions?.[remotePerson.id]||0;
@@ -36,6 +37,8 @@ for(const remotePerson of remote.data.people){
  if(localPerson.heroPhotoId&&!mergedPhotos.some(photo=>photo.id===localPerson.heroPhotoId&&photo.permission==='Confirmado'))localPerson.heroPhotoId='';
 }
 
+for(const remoteArticle of remote.data.articles||[]){const remoteArticleVersion=remote.data.articleVersions?.[remoteArticle.id]||0,previousRemoteVersion=state.articleVersions?.[remoteArticle.id]||0;if(state.remoteVersion!==null&&remoteArticleVersion<=previousRemoteVersion)continue;changedArticles++;const localArticle=(next.articles||[]).find(article=>article.id===remoteArticle.id);const localImageId=localArticle?.imageId||'';if(localArticle)Object.assign(localArticle,clone(remoteArticle),localImageId&&localImageId!==remoteArticle.imageId?{imageId:localImageId}:{});else next.articles=[...(next.articles||[]),clone(remoteArticle)];}
+
 for(const [remoteId,personId] of allImages(remote.data)){
  if(imageMap.has(remoteId))continue;
  const exists=await localImage(local.access,remoteId);
@@ -49,6 +52,6 @@ for(const [remoteId,personId] of allImages(remote.data)){
 }
 
 replaceImageIds(next,imageMap);
-if(changedPeople)await saveReport(local.access.base,local.access.headers,next,local.version);
-await writeState({remoteVersion:remote.version,personVersions:remote.data.personVersions||{},remoteToLocal:Object.fromEntries(imageMap)});
-console.log(`${changedPeople} Mensajeros sincronizados desde el formulario remoto. Las imágenes administrativas y los perfiles publicados locales se conservaron.`);
+if(changedPeople||changedArticles)await saveReport(local.access.base,local.access.headers,next,local.version);
+await writeState({remoteVersion:remote.version,personVersions:remote.data.personVersions||{},articleVersions:remote.data.articleVersions||{},remoteToLocal:Object.fromEntries(imageMap)});
+console.log(`${changedPeople} Mensajeros y ${changedArticles} artículos sincronizados desde el formulario remoto. Las publicaciones locales se conservaron.`);

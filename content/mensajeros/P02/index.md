@@ -2,6 +2,10 @@
   "title": "Jhonny Ballesteros",
   "type": "mensajeros",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/mensajeros/P02/",
   "mensajeroId": "P02",
   "role": "Maestro",
@@ -58,5 +62,7 @@
       "credit": ""
     }
   ],
-  "publishedAt": "2026-11-24T17:09:07.358Z"
+  "publishedAt": "2026-11-24T17:09:07.358Z",
+  "date": "2026-11-24T17:09:07.358Z",
+  "lastmod": "2026-11-24T17:09:07.358Z"
 }

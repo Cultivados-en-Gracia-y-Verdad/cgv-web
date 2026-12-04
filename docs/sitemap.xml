@@ -82,17 +82,47 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
+    <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-04T17:10:52+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/</loc>
+    <lastmod>2026-12-04T17:10:52+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/P06/</loc>
+    <lastmod>2026-12-04T17:10:52+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/P02/</loc>
+    <lastmod>2026-11-24T17:09:07+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/P03/</loc>
+    <lastmod>2026-11-23T21:57:32+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/P05/</loc>
+    <lastmod>2026-11-23T19:35:41+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>http://localhost:1313/mensajeros/P08/</loc>
+    <lastmod>2026-11-20T19:49:28+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
     <loc>http://localhost:1313/contacto/</loc>
     <lastmod>2026-07-14T00:00:00-04:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
     <loc>http://localhost:1313/descargas/</loc>
-    <lastmod>2026-07-14T00:00:00-04:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>http://localhost:1313/</loc>
     <lastmod>2026-07-14T00:00:00-04:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -136,10 +166,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
-    <loc>http://localhost:1313/mensajeros/P08/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
     <loc>http://localhost:1313/articulos/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -149,10 +175,6 @@
     <priority>0.7</priority>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>http://localhost:1313/mensajeros/P03/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
@@ -172,18 +194,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
-    <loc>http://localhost:1313/mensajeros/P02/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>http://localhost:1313/mensajeros/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>http://localhost:1313/mensajeros/P05/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
     <loc>http://localhost:1313/nosotros/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
@@ -197,10 +207,6 @@
     <priority>0.7</priority>
   </url><url>
     <loc>http://localhost:1313/tags/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>http://localhost:1313/mensajeros/P06/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>

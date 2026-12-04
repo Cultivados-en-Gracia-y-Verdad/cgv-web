@@ -2,6 +2,10 @@
   "title": "Uzai Padilla",
   "type": "mensajeros",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/mensajeros/P06/",
   "mensajeroId": "P06",
   "role": "Maestro de la Biblia",
@@ -64,5 +68,7 @@
       "credit": "No lo sé "
     }
   ],
-  "publishedAt": "2026-12-04T17:10:52.555Z"
+  "publishedAt": "2026-12-04T17:10:52.555Z",
+  "date": "2026-12-04T17:10:52.555Z",
+  "lastmod": "2026-12-04T17:10:52.555Z"
 }

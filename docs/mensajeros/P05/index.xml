@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Naiot y Ane — Mensajeros CGV</title>
+    <link>http://localhost:1313/mensajeros/P05/</link>
+    <description>Poder confiar a otros el evangelio por medio de la enseñanza de las escrituras, sabiendo que eso es lo que nos capacita para ser instrumentos, ya que tenemos este tesoro en vasos de barro, pero la excelencia del poder es de Dios. La iglesia está proveyendo todo lo que puede a los que trabajamos en la ensñenaza, es decir los almuerzos y una ofrenda semanal para ciertas necesidades. Pueden participar en este sostenimiento si Dios lo permite y poder ser parte de que dediquemos completamente el tiempo a la enseñanza</description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <atom:link href="http://localhost:1313/mensajeros/P05/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Mon, 23 Nov 2026 19:35:41 &#43;0000</lastBuildDate>
+    <item>
+      <title>Naiot y Ane</title>
+      <link>http://localhost:1313/mensajeros/P05/</link>
+      <guid isPermaLink="false">http://localhost:1313/mensajeros/P05/#1795462541</guid>
+      <pubDate>Mon, 23 Nov 2026 19:35:41 &#43;0000</pubDate>
+      <description>Poder confiar a otros el evangelio por medio de la enseñanza de las escrituras, sabiendo que eso es lo que nos capacita para ser instrumentos, ya que tenemos este tesoro en vasos de barro, pero la excelencia del poder es de Dios. La iglesia está proveyendo todo lo que puede a los que trabajamos en la ensñenaza, es decir los almuerzos y una ofrenda semanal para ciertas necesidades. Pueden participar en este sostenimiento si Dios lo permite y poder ser parte de que dediquemos completamente el tiempo a la enseñanza</description>
+    </item>
+  </channel>
+</rss>

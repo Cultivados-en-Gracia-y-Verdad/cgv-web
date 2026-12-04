@@ -157,6 +157,7 @@ for (const profile of profiles) {
     title: profile.name,
     type: 'mensajeros',
     layout: 'single',
+    outputs: ['HTML', 'RSS'],
     url: `/mensajeros/${profile.id}/`,
     mensajeroId: profile.id,
     role: profile.role,
@@ -178,6 +179,8 @@ for (const profile of profiles) {
     banner_alt: `Foto principal de ${profile.name}`,
     photos: galleryPhotos,
     publishedAt: profile.publishedAt,
+    date: profile.publishedAt,
+    lastmod: profile.publishedAt,
   };
   await fs.writeFile(
     path.join(profileDir, 'index.md'),

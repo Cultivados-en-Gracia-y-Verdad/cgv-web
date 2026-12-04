@@ -52,8 +52,12 @@
 <link href="{{ "css/owl.carousel.css" | relURL }}" rel="stylesheet">
 <link href="{{ "css/owl.theme.css" | relURL }}" rel="stylesheet">
 
-<!-- RSS feed -->
-<link rel="alternate" href="{{ "/index.xml" | absURL }}" type="application/rss+xml" title="{{ .Site.Title }}">
+<!-- RSS feed: prefer the current section or profile feed when one exists. -->
+{{ with .OutputFormats.Get "RSS" }}
+<link rel="alternate" href="{{ .Permalink }}" type="application/rss+xml" title="{{ $.Title }} — RSS">
+{{ else }}
+<link rel="alternate" href="{{ "/index.xml" | absURL }}" type="application/rss+xml" title="{{ .Site.Title }} — RSS">
+{{ end }}
 
 <!-- Facebook OpenGraph tags -->
 {{ $is_blog := and (eq .Type "blog") (eq .Kind "page") }}

@@ -2,6 +2,10 @@
   "title": "Alan Fabián Valdivia Tórrez",
   "type": "mensajeros",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/mensajeros/P08/",
   "mensajeroId": "P08",
   "role": "Maestro",
@@ -51,5 +55,7 @@
       "credit": ""
     }
   ],
-  "publishedAt": "2026-11-20T19:49:28.029Z"
+  "publishedAt": "2026-11-20T19:49:28.029Z",
+  "date": "2026-11-20T19:49:28.029Z",
+  "lastmod": "2026-11-20T19:49:28.029Z"
 }

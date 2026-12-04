@@ -1,0 +1,42 @@
+{{- $channel := . -}}
+{{- $channelHTML := .OutputFormats.Get "HTML" -}}
+{{- $channelRSS := .OutputFormats.Get "RSS" -}}
+{{- $pages := slice -}}
+{{- $channelTitle := printf "%s — Mensajeros CGV" .Title -}}
+{{- if .IsSection -}}
+  {{- $pages = .Pages.ByLastmod.Reverse -}}
+  {{- $channelTitle = .Title -}}
+{{- else -}}
+  {{- $pages = slice . -}}
+{{- end -}}
+{{- $description := .Description | default (printf "Actualizaciones de %s" .Title) -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ $channelTitle | transform.XMLEscape | safeHTML }}</title>
+    <link>{{ $channelHTML.Permalink }}</link>
+    <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+    <generator>Hugo</generator>
+    <language>{{ .Site.Language.Locale | default "es" }}</language>
+    <atom:link href="{{ $channelRSS.Permalink }}" rel="self" type="application/rss+xml" />
+    {{- with index $pages 0 }}
+    <lastBuildDate>{{ .Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+    {{- end }}
+    {{- range $pages }}
+      {{- $itemHTML := .OutputFormats.Get "HTML" -}}
+      {{- $itemDescription := .Params.summary | default .Params.bio | default .Description -}}
+      {{- with .Params.prayerRequests }}
+        {{- if gt (len .) 0 -}}
+          {{- $itemDescription = printf "%s\n\nPeticiones de oración:\n- %s" $itemDescription (delimit . "\n- ") -}}
+        {{- end -}}
+      {{- end }}
+    <item>
+      <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $itemHTML.Permalink }}</link>
+      <guid isPermaLink="false">{{ $itemHTML.Permalink }}#{{ .Lastmod.Unix }}</guid>
+      <pubDate>{{ .Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <description>{{ $itemDescription | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

@@ -2,6 +2,10 @@
   "title": "Cele Limachi",
   "type": "mensajeros",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/mensajeros/P03/",
   "mensajeroId": "P03",
   "role": "Maestra de niños",
@@ -51,5 +55,7 @@
       "credit": ""
     }
   ],
-  "publishedAt": "2026-11-23T21:57:32.591Z"
+  "publishedAt": "2026-11-23T21:57:32.591Z",
+  "date": "2026-11-23T21:57:32.591Z",
+  "lastmod": "2026-11-23T21:57:32.591Z"
 }

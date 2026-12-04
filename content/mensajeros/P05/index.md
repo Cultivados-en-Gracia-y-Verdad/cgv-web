@@ -2,6 +2,10 @@
   "title": "Naiot y Ane",
   "type": "mensajeros",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/mensajeros/P05/",
   "mensajeroId": "P05",
   "role": "Pastor Maestro ",
@@ -37,5 +41,7 @@
       "credit": ""
     }
   ],
-  "publishedAt": "2026-11-23T19:35:41.075Z"
+  "publishedAt": "2026-11-23T19:35:41.075Z",
+  "date": "2026-11-23T19:35:41.075Z",
+  "lastmod": "2026-11-23T19:35:41.075Z"
 }

@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Artículo del mes on Discipulado CGV</title>
-		<link>http://localhost:1313/articulos/</link>
+		<link>https://discipuladocgv.org/articulos/</link>
 		<description>Recent content in Artículo del mes on Discipulado CGV</description>
 		<generator>Hugo</generator>
 		<language>es</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/articulos/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://discipuladocgv.org/articulos/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>

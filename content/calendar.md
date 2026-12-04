@@ -1,12 +1,13 @@
 ---
-title: "Calendar"
-date: 2023-08-31T15:11:42-04:00
+title: "Calendario CGV"
+date: 2026-12-04T15:20:00-05:00
+lastmod: 2026-12-04T15:20:00-05:00
 draft: false
 layout: "calendar"
 type: "posts"
+description: "Suscríbete al calendario oficial de CGV para recibir actividades, clases y fechas importantes."
+calendar_webcal: "webcal://p54-caldav.icloud.com/published/2/MTY3NDIzMTYyMTY3NDIzMdBOvOTUrbZbWBqHXXiuULFjPrxayuX0eUohjEdWPBws13Qoi81g0ZLn2JJjznb7xvDkFvO9fY5fqrnNQwrer9Y"
+calendar_https: "https://p54-caldav.icloud.com/published/2/MTY3NDIzMTYyMTY3NDIzMdBOvOTUrbZbWBqHXXiuULFjPrxayuX0eUohjEdWPBws13Qoi81g0ZLn2JJjznb7xvDkFvO9fY5fqrnNQwrer9Y"
 ---
 
-# Calendario CGV 2026
-
-<iframe src="https://cloud.cc3d.org/index.php/apps/calendar/embed/pm2HAx8ZQg2j7HBN/dayGridMonth/2026-03-01" style="border:0px solid rgb(8, 0, 255);width:100%;height:600px;"></iframe>
-                          <a href="https://cloud.cc3d.org/index.php/apps/calendar/embed/pm2HAx8ZQg2j7HBN/dayGridMonth/2025-02-01" target="_blank">Abrir</a>
+Consulta las actividades, clases y fechas importantes de Cultivados en Gracia y Verdad. Al suscribirte, los cambios futuros aparecerán automáticamente en tu aplicación de calendario.

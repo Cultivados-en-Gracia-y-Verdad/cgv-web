@@ -85,6 +85,11 @@ enableRobotsTXT = true
     weight = 4
 
 [[menu.main]]
+    name = "Calendario"
+    url = "/calendar/"
+    weight = 5
+
+[[menu.main]]
     name = "ROOTS"
     url = "/ROOTS/"
     parent = "curriculo"

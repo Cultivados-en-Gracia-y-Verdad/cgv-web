@@ -1,35 +1,40 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
-
-  <head>
-    {{ partial "headers.html" . }}
-    {{ partial "custom_headers.html" . }}
-  </head>
-
-  <body>
-    <div id="all">
-
-        {{ partial "top.html" . }}
-
-        {{ partial "nav.html" . }}
-
-        {{ partial "breadcrumbs.html" . }}
-
-        <div id="content">
-            
-                          {{ .Content }}
-                          <iframe src="https://cloud.cc3d.org/index.php/apps/calendar/embed/pm2HAx8ZQg2j7HBN/dayGridMonth/2025-02-01" style="border:0px solid rgb(8, 0, 255);width:100%;height:600px;"></iframe>
-                          <a href="https://cloud.cc3d.org/index.php/apps/calendar/embed/pm2HAx8ZQg2j7HBN/dayGridMonth/2025-02-01" target="_blank">Abrir</a>
-                       
+<head>
+  {{ partial "headers.html" . }}
+  {{ partial "custom_headers.html" . }}
+  <link rel="stylesheet" href="{{ "css/calendar.css" | relURL }}">
+  {{ with .Params.calendar_https }}<link rel="alternate" type="text/calendar" href="{{ . | safeURL }}" title="Calendario CGV">{{ end }}
+</head>
+<body>
+  <div id="all">
+    {{ partial "top.html" . }}
+    {{ partial "nav.html" . }}
+    <main class="cgv-calendar">
+      <header class="cgv-calendar-hero">
+        <p class="cgv-calendar-eyebrow">AGENDA OFICIAL</p>
+        <h1>{{ .Title }}</h1>
+        <div class="cgv-calendar-intro">{{ .Content }}</div>
+        <div class="cgv-calendar-actions">
+          {{ with .Params.calendar_webcal }}<a class="cgv-calendar-button primary" href="{{ . | safeURL }}"><i class="far fa-calendar-plus" aria-hidden="true"></i> Suscribirme al calendario</a>{{ end }}
+          {{ with .Params.calendar_https }}<a class="cgv-calendar-button secondary" href="{{ . | safeURL }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-download" aria-hidden="true"></i> Descargar o importar</a>{{ end }}
         </div>
-        <!-- /#content -->
-
-        {{ partial "footer.html" . }}
-
-    </div>
-    <!-- /#all -->
-
-    {{ partial "scripts.html" . }}
-
-  </body>
+      </header>
+      <section class="cgv-calendar-help" aria-labelledby="calendar-help-title">
+        <div class="cgv-calendar-icon" aria-hidden="true"><i class="far fa-calendar-check"></i></div>
+        <div>
+          <h2 id="calendar-help-title">Recibe cada actualización</h2>
+          <ol>
+            <li>Selecciona <strong>Suscribirme al calendario</strong>.</li>
+            <li>Autoriza la apertura de tu aplicación de calendario.</li>
+            <li>Confirma la suscripción. Las nuevas actividades y los cambios se actualizarán automáticamente.</li>
+          </ol>
+          <p>Si el primer botón no abre una aplicación, usa <strong>Descargar o importar</strong> para añadir el calendario manualmente en Google Calendar, Outlook u otro servicio.</p>
+        </div>
+      </section>
+    </main>
+    {{ partial "footer.html" . }}
+  </div>
+  {{ partial "scripts.html" . }}
+</body>
 </html>

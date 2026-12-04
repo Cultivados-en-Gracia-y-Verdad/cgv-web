@@ -1,5 +1,10 @@
 [
   {
+    "title": "Calendario CGV",
+    "content": "Consulta las actividades, clases y fechas importantes de Cultivados en Gracia y Verdad. Al suscribirte, los cambios futuros aparecerán automáticamente en tu aplicación de calendario.\n",
+    "url": "/calendar/"
+  },
+  {
     "title": "Uzai Padilla",
     "content": "",
     "url": "/mensajeros/P06/"
@@ -53,11 +58,6 @@
     "title": "Plan de Estudios",
     "content": "Plan de Estudios CGV 2026 1. En Camino a Emaús 2. Dios en Su Revelación 3. Habacúc 4. Claridad del Evangelio 5. Romanos 1-8 6. Gálatas 7. Introducción al Griego 8. Manejo Correcto del Mensaje 9. Romanos 9-16 10. Efésios 11. Judas 12. Colosenses 13. Filipenses 14. Santiago 15. Hebreos 16. 1 Timoteo 17. Tito 18. Daniel 19. Zacarías 20. Apocalipsis Ministerio Práctico 21. 1 \u0026amp; 2 Pedro ",
     "url": "/plan-de-estudios/"
-  },
-  {
-    "title": "Calendar",
-    "content": "Calendario CGV 2026 Abrir",
-    "url": "/calendar/"
   },
   {
     "title": "Costos",

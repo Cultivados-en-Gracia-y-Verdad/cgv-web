@@ -1,15 +1,111 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Currículo on Discipulado CGV</title>
-		<link>https://discipuladocgv.org/courses/</link>
-		<description>Recent content in Currículo on Discipulado CGV</description>
-		<generator>Hugo</generator>
-		<language>es</language>
-		
-		
-		
-		
-			<atom:link href="https://discipuladocgv.org/courses/index.xml" rel="self" type="application/rss+xml" />
-	</channel>
+  <channel>
+    <title>Cursos de Discipulado CGV</title>
+    <link>https://discipuladocgv.org/courses/</link>
+    <description>Manuales y materiales bíblicos de los cursos de Cultivados en Gracia y Verdad.</description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <atom:link href="https://discipuladocgv.org/courses/index.xml" rel="self" type="application/rss+xml" /><item>
+      <title>1 Corintios</title>
+      <link>https://discipuladocgv.org/courses/1coritios/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/1coritios/</guid>
+      <description>La Iglesia Espiritual - según sí mismos</description>
+    </item><item>
+      <title>1 Juan - Llamados a la comunión</title>
+      <link>https://discipuladocgv.org/courses/1juan/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/1juan/</guid>
+      <description>Participando en La Vida</description>
+    </item><item>
+      <title>1 Pedro - Extranjeros con herencia</title>
+      <link>https://discipuladocgv.org/courses/1pedro/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/1pedro/</guid>
+      <description>Una carta a creyentes dispersos que sufren por hacer el bien</description>
+    </item><item>
+      <title>1 Timoteo</title>
+      <link>https://discipuladocgv.org/courses/1timoteo/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/1timoteo/</guid>
+      <description>La Iglesia del Dios Vivo</description>
+    </item><item>
+      <title>Apocalipsis - Lo que debe suceder pronto</title>
+      <link>https://discipuladocgv.org/courses/apocalipsis/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/apocalipsis/</guid>
+      <description>La revelación de Jesús Cristo a sus siervos</description>
+    </item><item>
+      <title>Daniel - El reino de los hombres, dado y quitado</title>
+      <link>https://discipuladocgv.org/courses/daniel/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/daniel/</guid>
+      <description>Una piedra cortada no con manos, y un reino que los santos poseerán</description>
+    </item><item>
+      <title>Discipulado - Participar con el Constructor</title>
+      <link>https://discipuladocgv.org/courses/discipulado-biblico/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/discipulado-biblico/</guid>
+      <description>Hasta que Él venga</description>
+    </item><item>
+      <title>Efesios</title>
+      <link>https://discipuladocgv.org/courses/efesios/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/efesios/</guid>
+      <description>El misterio de Cristo revelado por medio del evangelio</description>
+    </item><item>
+      <title>El Dios de la Historia</title>
+      <link>https://discipuladocgv.org/courses/el-dios-de-la-historia/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/el-dios-de-la-historia/</guid>
+      <description>Un estudio chronológico de la revelación de Dios</description>
+    </item><item>
+      <title>Filemón</title>
+      <link>https://discipuladocgv.org/courses/filemon/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/filemon/</guid>
+      <description>Recíbelo como a mi</description>
+    </item><item>
+      <title>Filipenses</title>
+      <link>https://discipuladocgv.org/courses/filipenses/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/filipenses/</guid>
+      <description>Viviendo lo que ya es verdadero</description>
+    </item><item>
+      <title>Gálatas</title>
+      <link>https://discipuladocgv.org/courses/galatas/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/galatas/</guid>
+      <description>Llamados para libertad</description>
+    </item><item>
+      <title>Habacuc</title>
+      <link>https://discipuladocgv.org/courses/habacuc/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/habacuc/</guid>
+      <description>Haré una obra</description>
+    </item><item>
+      <title>Introducción al Griego</title>
+      <link>https://discipuladocgv.org/courses/introduccion-al-griego/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/introduccion-al-griego/</guid>
+      <description>Como usar herramientas bíblicas</description>
+    </item><item>
+      <title>Navegando el Texto</title>
+      <link>https://discipuladocgv.org/courses/navegado-el-texto/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/navegado-el-texto/</guid>
+      <description>Como leer, observar y seguir el flujo del texto bíblico</description>
+    </item><item>
+      <title>Romanos 1-8</title>
+      <link>https://discipuladocgv.org/courses/romanos1-8/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/romanos1-8/</guid>
+      <description>El Evangelio de Poder</description>
+    </item><item>
+      <title>Romanos 9-16</title>
+      <link>https://discipuladocgv.org/courses/romanos9-16/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/romanos9-16/</guid>
+      <description>CONFIABLE</description>
+    </item><item>
+      <title>Santiago</title>
+      <link>https://discipuladocgv.org/courses/santiago/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/santiago/</guid>
+      <description>Preción, orientación y plenitúd</description>
+    </item><item>
+      <title>Tito - Por esta causa te deje</title>
+      <link>https://discipuladocgv.org/courses/tito/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/tito/</guid>
+      <description>Un encargo conforme a la Fe, Verdad, Piedad y Esperanza</description>
+    </item><item>
+      <title>Zacarias - Y será Jehová por rey</title>
+      <link>https://discipuladocgv.org/courses/zacarias/</link>
+      <guid isPermaLink="true">https://discipuladocgv.org/courses/zacarias/</guid>
+      <description>Vuélvanse a mí, y yo me volveré a ustedes</description>
+    </item>
+  </channel>
 </rss>

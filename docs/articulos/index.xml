@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Artículo del mes on Discipulado CGV</title>
-		<link>https://discipuladocgv.org/articulos/</link>
-		<description>Recent content in Artículo del mes on Discipulado CGV</description>
-		<generator>Hugo</generator>
-		<language>es</language>
-		
-		
-		
-		
-			<atom:link href="https://discipuladocgv.org/articulos/index.xml" rel="self" type="application/rss+xml" />
-	</channel>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Artículo del mes · Discipulado CGV</title>
+    <link>https://discipuladocgv.org/articulos/</link>
+    <description>Reflexiones mensuales de Mensajeros y autores invitados de CGV.</description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <atom:link href="https://discipuladocgv.org/articulos/index.xml" rel="self" type="application/rss+xml" />
+  </channel>
 </rss>

@@ -23,6 +23,12 @@
           mediante Centros de Capacitación dirigidos por la iglesia, en la iglesia
           y para la iglesia.
         </p>
+        {{ with .OutputFormats.Get "RSS" }}
+          <a class="cgv-courses-rss" href="{{ .RelPermalink }}">
+            <i class="fas fa-rss" aria-hidden="true"></i>
+            Suscribirse a los cursos
+          </a>
+        {{ end }}
       </header>
 
       <section class="cgv-download-note">

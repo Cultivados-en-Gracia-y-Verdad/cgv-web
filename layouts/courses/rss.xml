@@ -1,0 +1,24 @@
+{{- $html := .OutputFormats.Get "HTML" -}}
+{{- $rss := .OutputFormats.Get "RSS" -}}
+{{- $courses := .Pages.ByTitle -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Cursos de Discipulado CGV</title>
+    <link>{{ $html.Permalink }}</link>
+    <description>Manuales y materiales bíblicos de los cursos de Cultivados en Gracia y Verdad.</description>
+    <generator>Hugo</generator>
+    <language>{{ .Site.Language.Locale | default "es" }}</language>
+    <atom:link href="{{ $rss.Permalink }}" rel="self" type="application/rss+xml" />
+    {{- range $courses }}
+      {{- $courseHTML := .OutputFormats.Get "HTML" -}}
+      {{- $courseDescription := .Description | default .Params.proposito | default "Material bíblico de Discipulado CGV." -}}
+    <item>
+      <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $courseHTML.Permalink }}</link>
+      <guid isPermaLink="true">{{ $courseHTML.Permalink }}</guid>
+      <description>{{ $courseDescription | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

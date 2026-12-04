@@ -737,3 +737,4 @@ a {
   font-size: 17px;
   line-height: 1.65;
 }
+.cgv-courses-rss{display:inline-flex;align-items:center;gap:10px;margin-top:24px;padding:13px 20px;border:2px solid #2f7650;border-radius:9px;background:#fff;color:#225f3e!important;font-size:19px;font-weight:800;text-decoration:none!important}.cgv-courses-rss:hover,.cgv-courses-rss:focus{background:#eaf4e7;color:#17492e!important}

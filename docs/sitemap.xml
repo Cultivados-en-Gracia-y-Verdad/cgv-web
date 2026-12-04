@@ -102,6 +102,16 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
+    <loc>https://discipuladocgv.org/articulos/</loc>
+    <lastmod>2026-12-01T12:00:00-04:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
+    <loc>https://discipuladocgv.org/articulos/2026-12-a001/</loc>
+    <lastmod>2026-12-01T12:00:00-04:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
     <loc>https://discipuladocgv.org/mensajeros/P02/</loc>
     <lastmod>2026-11-24T17:09:07+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -163,10 +173,6 @@
     <priority>0.7</priority>
   </url><url>
     <loc>https://discipuladocgv.org/admisiones/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url><url>
-    <loc>https://discipuladocgv.org/articulos/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>

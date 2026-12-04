@@ -19,7 +19,7 @@ export async function importAuthorized(req:Request,participant:string|null=null)
  const index=Number(req.headers.get('x-cgv-part-index'));
  const total=Number(req.headers.get('x-cgv-part-total'));
  if(participant&&personId!==participant)return noAccess();
- if(!/^[a-f0-9-]{36}$/i.test(uploadId)||!/^P\d+$/.test(personId)||!Number.isInteger(index)||!Number.isInteger(total)||index<0||index>=total||total<1||total>80)return Response.json({error:'La transferencia de la imagen no es válida.'},{status:400});
+ if(!/^[a-f0-9-]{36}$/i.test(uploadId)||!/^[AP]\d+$/.test(personId)||!Number.isInteger(index)||!Number.isInteger(total)||index<0||index>=total||total<1||total>80)return Response.json({error:'La transferencia de la imagen no es válida.'},{status:400});
  const chunk=new Uint8Array(await req.arrayBuffer());
  if(!chunk.length||chunk.length>chunkLimit)return Response.json({error:'El fragmento de imagen es demasiado grande.'},{status:413});
  const prefix=`sync-chunks/${uploadId}/`;

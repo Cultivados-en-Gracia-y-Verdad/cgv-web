@@ -1,0 +1,55 @@
+{
+  "schema": "cgv-calendar-events-v1",
+  "events": [
+    {
+      "id": "551802a68ea6423066101a09",
+      "sequence": 0,
+      "title": "John Wry's Zoom Meeting",
+      "location": "https://zoom.us/j/97103162190?pwd=elZrTHhuZko5K0tzeEhVbzQxVmhBZz09",
+      "start": "2021-03-05T20:00:00",
+      "startLabel": "05/03/2021 · 20:00 · America/Montreal",
+      "recurring": false,
+      "updatedAt": "2021-03-06T00:45:10Z"
+    },
+    {
+      "id": "ccad140266f9bc88441aa9f5",
+      "sequence": 0,
+      "title": "Bret’s birthday",
+      "location": "",
+      "start": "2022-02-14",
+      "startLabel": "14/02/2022 · Todo el día",
+      "recurring": true,
+      "updatedAt": "2026-11-25T19:08:54Z"
+    },
+    {
+      "id": "3d9372046a304b5f979e2f02",
+      "sequence": 0,
+      "title": "JG arrives from US",
+      "location": "",
+      "start": "2022-05-08",
+      "startLabel": "08/05/2022 · Todo el día",
+      "recurring": false,
+      "updatedAt": "2022-04-27T18:38:17Z"
+    },
+    {
+      "id": "1b666a883ea721220d94a556",
+      "sequence": 0,
+      "title": "lanzamiento de mensajeros cgv",
+      "location": "",
+      "start": "2026-11-23T09:00:00",
+      "startLabel": "23/11/2026 · 09:00 · America/Toronto",
+      "recurring": false,
+      "updatedAt": "2026-11-25T05:17:03Z"
+    },
+    {
+      "id": "b8b4e1b574f5fc53abaea701",
+      "sequence": 0,
+      "title": "INICIO DE CLASES",
+      "location": "",
+      "start": "2027-02-08T09:00:00",
+      "startLabel": "08/02/2027 · 09:00 · America/Toronto",
+      "recurring": false,
+      "updatedAt": "2026-12-03T20:57:41Z"
+    }
+  ]
+}

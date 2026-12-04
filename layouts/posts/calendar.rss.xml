@@ -1,0 +1,44 @@
+{{- $html := .OutputFormats.Get "HTML" -}}
+{{- $rss := .OutputFormats.Get "RSS" -}}
+{{- $description := .Description | default "Actualizaciones del calendario oficial de CGV." -}}
+{{- $events := hugo.Data.calendar_events.events | default (slice) -}}
+{{- $latest := .Lastmod -}}
+{{- range $events -}}
+  {{- $updated := time.AsTime .updatedAt -}}
+  {{- if $updated.After $latest }}{{ $latest = $updated }}{{ end -}}
+{{- end -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
+    <link>{{ $html.Permalink }}</link>
+    <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+    <generator>Hugo</generator>
+    <language>{{ .Site.Language.Locale | default "es" }}</language>
+    <lastBuildDate>{{ $latest.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+    <atom:link href="{{ $rss.Permalink }}" rel="self" type="application/rss+xml" />
+    {{- with .Params.calendar_https }}
+    <atom:link href="{{ . | safeURL }}" rel="related" type="text/calendar" title="Suscripción iCalendar de CGV" />
+    {{- end }}
+    {{- range $events }}
+      {{- $itemDescription := printf "Fecha: %s" .startLabel -}}
+      {{- with .location }}{{ $itemDescription = printf "%s\nLugar: %s" $itemDescription . }}{{ end -}}
+      {{- if .recurring }}{{ $itemDescription = printf "%s\nActividad recurrente." $itemDescription }}{{ end -}}
+    <item>
+      <title>{{ .title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $html.Permalink }}</link>
+      <guid isPermaLink="false">cgv-calendar:{{ .id }}:{{ .sequence }}</guid>
+      <pubDate>{{ (time.AsTime .updatedAt).Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <description>{{ $itemDescription | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- else }}
+    <item>
+      <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $html.Permalink }}</link>
+      <guid isPermaLink="false">{{ $html.Permalink }}#{{ .Lastmod.Unix }}</guid>
+      <pubDate>{{ .Lastmod.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

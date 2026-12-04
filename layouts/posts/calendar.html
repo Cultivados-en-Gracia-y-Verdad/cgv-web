@@ -18,6 +18,7 @@
         <div class="cgv-calendar-actions">
           {{ with .Params.calendar_webcal }}<a class="cgv-calendar-button primary" href="{{ . | safeURL }}"><i class="far fa-calendar-plus" aria-hidden="true"></i> Suscribirme al calendario</a>{{ end }}
           {{ with .Params.calendar_https }}<a class="cgv-calendar-button secondary" href="{{ . | safeURL }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-download" aria-hidden="true"></i> Descargar o importar</a>{{ end }}
+          {{ with .OutputFormats.Get "RSS" }}<a class="cgv-calendar-button secondary" href="{{ .RelPermalink }}"><i class="fas fa-rss" aria-hidden="true"></i> RSS del calendario</a>{{ end }}
         </div>
       </header>
       <section class="cgv-calendar-help" aria-labelledby="calendar-help-title">

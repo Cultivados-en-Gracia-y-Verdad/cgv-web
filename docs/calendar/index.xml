@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Calendario CGV</title>
+    <link>https://discipuladocgv.org/calendar/</link>
+    <description>Suscríbete al calendario oficial de CGV para recibir actividades, clases y fechas importantes.</description>
+    <generator>Hugo</generator>
+    <language>es</language>
+    <lastBuildDate>Fri, 04 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <atom:link href="https://discipuladocgv.org/calendar/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://p54-caldav.icloud.com/published/2/MTY3NDIzMTYyMTY3NDIzMdBOvOTUrbZbWBqHXXiuULFjPrxayuX0eUohjEdWPBws13Qoi81g0ZLn2JJjznb7xvDkFvO9fY5fqrnNQwrer9Y" rel="related" type="text/calendar" title="Suscripción iCalendar de CGV" /><item>
+      <title>John Wry&#39;s Zoom Meeting</title>
+      <link>https://discipuladocgv.org/calendar/</link>
+      <guid isPermaLink="false">cgv-calendar:551802a68ea6423066101a09:0</guid>
+      <pubDate>Sat, 06 Mar 2021 00:45:10 &#43;0000</pubDate>
+      <description>Fecha: 05/03/2021 · 20:00 · America/Montreal&#xA;Lugar: https://zoom.us/j/97103162190?pwd=elZrTHhuZko5K0tzeEhVbzQxVmhBZz09</description>
+    </item><item>
+      <title>Bret’s birthday</title>
+      <link>https://discipuladocgv.org/calendar/</link>
+      <guid isPermaLink="false">cgv-calendar:ccad140266f9bc88441aa9f5:0</guid>
+      <pubDate>Wed, 25 Nov 2026 19:08:54 &#43;0000</pubDate>
+      <description>Fecha: 14/02/2022 · Todo el día&#xA;Actividad recurrente.</description>
+    </item><item>
+      <title>JG arrives from US</title>
+      <link>https://discipuladocgv.org/calendar/</link>
+      <guid isPermaLink="false">cgv-calendar:3d9372046a304b5f979e2f02:0</guid>
+      <pubDate>Wed, 27 Apr 2022 18:38:17 &#43;0000</pubDate>
+      <description>Fecha: 08/05/2022 · Todo el día</description>
+    </item><item>
+      <title>lanzamiento de mensajeros cgv</title>
+      <link>https://discipuladocgv.org/calendar/</link>
+      <guid isPermaLink="false">cgv-calendar:1b666a883ea721220d94a556:0</guid>
+      <pubDate>Wed, 25 Nov 2026 05:17:03 &#43;0000</pubDate>
+      <description>Fecha: 23/11/2026 · 09:00 · America/Toronto</description>
+    </item><item>
+      <title>INICIO DE CLASES</title>
+      <link>https://discipuladocgv.org/calendar/</link>
+      <guid isPermaLink="false">cgv-calendar:b8b4e1b574f5fc53abaea701:0</guid>
+      <pubDate>Thu, 03 Dec 2026 20:57:41 &#43;0000</pubDate>
+      <description>Fecha: 08/02/2027 · 09:00 · America/Toronto</description>
+    </item>
+  </channel>
+</rss>

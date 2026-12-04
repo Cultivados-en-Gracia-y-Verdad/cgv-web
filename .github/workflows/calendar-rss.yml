@@ -1,0 +1,46 @@
+name: Update CGV calendar RSS
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: calendar-rss
+  cancel-in-progress: false
+
+jobs:
+  update-calendar-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.165.0"
+          extended: true
+
+      - name: Refresh public calendar data
+        run: node tools/update-calendar-feed.mjs
+
+      - name: Rebuild calendar RSS
+        run: hugo
+
+      - name: Commit calendar changes
+        run: |
+          git add data/calendar_events.json docs/calendar/index.xml
+          if git diff --cached --quiet; then
+            echo "Calendar RSS is already current."
+            exit 0
+          fi
+          git config user.name "cgv-calendar-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git commit -m "Calendar: refresh RSS feed"
+          git push

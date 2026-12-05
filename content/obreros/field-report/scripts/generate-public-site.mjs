@@ -39,6 +39,75 @@ function requireImageInfo(imageId, profileId, kind = 'imagen aprobada') {
   return info;
 }
 
+const escapeArticleHtml = (value) => String(value || '')
+  .replaceAll('&', '&amp;')
+  .replaceAll('<', '&lt;')
+  .replaceAll('>', '&gt;')
+  .replaceAll('"', '&quot;');
+
+function formatArticleBody(value) {
+  const lines = String(value || '').replace(/\r\n?/g, '\n').split('\n');
+  const output = [];
+  const isHeading = (line) => {
+    const words = line.trim().split(/\s+/).filter(Boolean);
+    return line.length <= 100
+      && words.length <= 16
+      && !/^[“"'—-]/.test(line)
+      && !/[.!,:;”]$/.test(line)
+      && !line.includes('\t')
+      && !line.includes('→');
+  };
+
+  for (let index = 0; index < lines.length;) {
+    const line = lines[index].trim();
+    if (!line) { index += 1; continue; }
+
+    if (line.startsWith('“')) {
+      const quote = [line];
+      index += 1;
+      while (index < lines.length) {
+        const next = lines[index].trim();
+        if (!next || /^—\s*/.test(next)) break;
+        quote.push(next);
+        index += 1;
+      }
+      const citation = index < lines.length && /^—\s*/.test(lines[index].trim())
+        ? lines[index++].trim()
+        : '';
+      output.push(`<blockquote class="scripture-quotation"><p>${quote.map(escapeArticleHtml).join('<br>')}</p>${citation ? `<cite>${escapeArticleHtml(citation)}</cite>` : ''}</blockquote>`);
+      continue;
+    }
+
+    if (line.includes('\t')) {
+      const rows = [];
+      while (index < lines.length && lines[index].trim().includes('\t')) {
+        rows.push(lines[index].trim().split('\t').map(escapeArticleHtml));
+        index += 1;
+      }
+      const [head, ...body] = rows;
+      output.push(`<div class="article-table-wrap"><table class="article-comparison"><thead><tr>${head.map(cell => `<th>${cell}</th>`).join('')}</tr></thead><tbody>${body.map(row => `<tr>${row.map(cell => `<td>${cell}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      continue;
+    }
+
+    if (/^-\s+/.test(line)) {
+      const items = [];
+      while (index < lines.length && /^-\s+/.test(lines[index].trim())) {
+        items.push(lines[index].trim().replace(/^-\s+/, ''));
+        index += 1;
+      }
+      output.push(items.map(item => `- ${escapeArticleHtml(item)}`).join('\n'));
+      continue;
+    }
+
+    if (isHeading(line)) output.push(`## ${escapeArticleHtml(line)}`);
+    else if (line.includes('→')) output.push(`<p class="article-sequence">${escapeArticleHtml(line)}</p>`);
+    else output.push(escapeArticleHtml(line));
+    index += 1;
+  }
+
+  return `${output.join('\n\n')}\n`;
+}
+
 const completeIds = new Set(
   data.people
     .filter(
@@ -189,7 +258,7 @@ for (const profile of profiles) {
 }
 
 await fs.writeFile(path.join(articleContentRoot,'_index.md'),'---\ntitle: "Artículo del mes"\ntype: "articulos"\ndescription: "Reflexiones mensuales de Mensajeros y autores invitados de CGV."\n---\n');
-for(const article of articles){const slug=(article.month+'-'+article.id.toLowerCase()).replace(/[^a-z0-9-]/g,'-'),articleDir=path.join(articleContentRoot,slug),publicImageDir=path.join(articleImageRoot,article.id.toLowerCase());await fs.mkdir(articleDir,{recursive:true});await fs.mkdir(publicImageDir,{recursive:true});let heroImage='';if(article.imageId){const info=requireImageInfo(article.imageId,article.id,'imagen del artículo');await fs.copyFile(path.join(imagesDir,info.filename),path.join(publicImageDir,info.filename));heroImage=`/img/articulos/${article.id.toLowerCase()}/${info.filename}`;}const frontMatter={title:article.title,type:'articulos',layout:'single',url:`/articulos/${slug}/`,articleId:article.id,authorName:article.authorName,authorRole:article.authorRole,month:article.month,description:article.excerpt,excerpt:article.excerpt,body:article.body,heroImage,heroImageAlt:article.imageAlt,publishedAt:article.publishedAt,date:`${article.month}-01T12:00:00-04:00`};await fs.writeFile(path.join(articleDir,'index.md'),JSON.stringify(frontMatter,null,2)+'\n');}
+for(const article of articles){const slug=(article.month+'-'+article.id.toLowerCase()).replace(/[^a-z0-9-]/g,'-'),articleDir=path.join(articleContentRoot,slug),publicImageDir=path.join(articleImageRoot,article.id.toLowerCase());await fs.mkdir(articleDir,{recursive:true});await fs.mkdir(publicImageDir,{recursive:true});let heroImage='';if(article.imageId){const info=requireImageInfo(article.imageId,article.id,'imagen del artículo');await fs.copyFile(path.join(imagesDir,info.filename),path.join(publicImageDir,info.filename));heroImage=`/img/articulos/${article.id.toLowerCase()}/${info.filename}`;}const frontMatter={title:article.title,type:'articulos',layout:'single',url:`/articulos/${slug}/`,articleId:article.id,authorName:article.authorName,authorRole:article.authorRole,month:article.month,description:article.excerpt,excerpt:article.excerpt,heroImage,heroImageAlt:article.imageAlt,publishedAt:article.publishedAt,date:`${article.month}-01T12:00:00-04:00`};await fs.writeFile(path.join(articleDir,'index.md'),`${JSON.stringify(frontMatter,null,2)}\n\n${formatArticleBody(article.body)}`);}
 
 console.log(`${profiles.length} perfiles públicos preparados en content/mensajeros/.`);
 console.log(`${articles.length} artículos públicos preparados en content/articulos/.`);

@@ -3,3 +3,7 @@
 {{ if or (eq .Type "mensajeros") (eq .Section "mensajeros") }}
 <link rel="stylesheet" href="{{ "css/mensajeros.css" | relURL }}">
 {{ end }}
+{{ if or (eq .Type "articulos") (eq .Section "articulos") }}
+<link rel="stylesheet" href="{{ "css/articles.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/article-redesign.css" | relURL }}">
+{{ end }}

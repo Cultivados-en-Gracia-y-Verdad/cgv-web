@@ -1,0 +1,26 @@
+{{- $html := .OutputFormats.Get "HTML" -}}
+{{- $rss := .OutputFormats.Get "RSS" -}}
+{{- $description := .Params.excerpt | default .Description -}}
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>{{ .Title | transform.XMLEscape | safeHTML }} · Discipulado CGV</title>
+    <link>{{ $html.Permalink }}</link>
+    <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+    <generator>Hugo</generator>
+    <language>{{ .Site.Language.Locale | default "es" }}</language>
+    <atom:link href="{{ $rss.Permalink }}" rel="self" type="application/rss+xml" />
+    <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>
+    <item>
+      <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
+      <link>{{ $html.Permalink }}</link>
+      <guid isPermaLink="true">{{ $html.Permalink }}</guid>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      {{- with .Params.authorName }}
+      <dc:creator>{{ . | transform.XMLEscape | safeHTML }}</dc:creator>
+      {{- end }}
+      <description>{{ $description | transform.XMLEscape | safeHTML }}</description>
+      <content:encoded>{{ printf "<![CDATA[%s]]>" .Content | safeHTML }}</content:encoded>
+    </item>
+  </channel>
+</rss>

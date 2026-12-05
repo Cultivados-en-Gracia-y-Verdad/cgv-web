@@ -2,6 +2,10 @@
   "title": "Confesamos porque estamos en la luz",
   "type": "articulos",
   "layout": "single",
+  "outputs": [
+    "HTML",
+    "RSS"
+  ],
   "url": "/articulos/2026-12-a001/",
   "articleId": "A001",
   "authorName": "John Wry",

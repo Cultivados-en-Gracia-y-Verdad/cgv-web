@@ -1,111 +1,254 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Cursos de Discipulado CGV</title>
     <link>https://discipuladocgv.org/courses/</link>
     <description>Manuales y materiales bíblicos de los cursos de Cultivados en Gracia y Verdad.</description>
     <generator>Hugo</generator>
     <language>es</language>
-    <atom:link href="https://discipuladocgv.org/courses/index.xml" rel="self" type="application/rss+xml" /><item>
+    <atom:link href="https://discipuladocgv.org/courses/index.xml" rel="self" type="application/rss+xml" />
+    <item>
       <title>1 Corintios</title>
       <link>https://discipuladocgv.org/courses/1coritios/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/1coritios/</guid>
-      <description>La Iglesia Espiritual - según sí mismos</description>
-    </item><item>
+      <description>&lt;p&gt;La Iglesia Espiritual - según sí mismos&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1coritios/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1coritios/images/portada_hu_f2123924b3302b03.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;La Iglesia Espiritual - según sí mismos&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1coritios/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1coritios/images/portada_hu_f2123924b3302b03.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/1coritios/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/1coritios/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/1coritios/images/portada_hu_f2123924b3302b03.png" width="320" height="480" />
+      <media:title type="plain">1 Corintios</media:title>
+      <media:description type="plain">La Iglesia Espiritual - según sí mismos</media:description>
+    </item>
+    <item>
       <title>1 Juan - Llamados a la comunión</title>
       <link>https://discipuladocgv.org/courses/1juan/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/1juan/</guid>
-      <description>Participando en La Vida</description>
-    </item><item>
+      <description>&lt;p&gt;Participando en La Vida&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1juan/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1juan/images/portada_hu_854b5cfa24044675.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;452&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Participando en La Vida&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1juan/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1juan/images/portada_hu_854b5cfa24044675.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;452&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/1juan/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/1juan/images/portada.png" type="image/png" medium="image" width="1055" height="1491" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/1juan/images/portada_hu_854b5cfa24044675.png" width="320" height="452" />
+      <media:title type="plain">1 Juan - Llamados a la comunión</media:title>
+      <media:description type="plain">Participando en La Vida</media:description>
+    </item>
+    <item>
       <title>1 Pedro - Extranjeros con herencia</title>
       <link>https://discipuladocgv.org/courses/1pedro/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/1pedro/</guid>
-      <description>Una carta a creyentes dispersos que sufren por hacer el bien</description>
-    </item><item>
+      <description>&lt;p&gt;Una carta a creyentes dispersos que sufren por hacer el bien&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1pedro/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1pedro/images/portada_hu_9ab3cbd2c15cecad.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;453&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Una carta a creyentes dispersos que sufren por hacer el bien&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1pedro/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1pedro/images/portada_hu_9ab3cbd2c15cecad.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;453&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/1pedro/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/1pedro/images/portada.png" type="image/png" medium="image" width="1054" height="1492" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/1pedro/images/portada_hu_9ab3cbd2c15cecad.png" width="320" height="453" />
+      <media:title type="plain">1 Pedro - Extranjeros con herencia</media:title>
+      <media:description type="plain">Una carta a creyentes dispersos que sufren por hacer el bien</media:description>
+    </item>
+    <item>
       <title>1 Timoteo</title>
       <link>https://discipuladocgv.org/courses/1timoteo/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/1timoteo/</guid>
-      <description>La Iglesia del Dios Vivo</description>
-    </item><item>
+      <description>&lt;p&gt;La Iglesia del Dios Vivo&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1timoteo/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1timoteo/images/portada_hu_e96d136376a15ed0.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;La Iglesia del Dios Vivo&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/1timoteo/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/1timoteo/images/portada_hu_e96d136376a15ed0.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/1timoteo/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/1timoteo/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/1timoteo/images/portada_hu_e96d136376a15ed0.png" width="320" height="480" />
+      <media:title type="plain">1 Timoteo</media:title>
+      <media:description type="plain">La Iglesia del Dios Vivo</media:description>
+    </item>
+    <item>
       <title>Apocalipsis - Lo que debe suceder pronto</title>
       <link>https://discipuladocgv.org/courses/apocalipsis/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/apocalipsis/</guid>
-      <description>La revelación de Jesús Cristo a sus siervos</description>
-    </item><item>
+      <description>&lt;p&gt;La revelación de Jesús Cristo a sus siervos&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/apocalipsis/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/apocalipsis/images/portada-first_hu_394a730dd24a65ba.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;453&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;La revelación de Jesús Cristo a sus siervos&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/apocalipsis/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/apocalipsis/images/portada-first_hu_394a730dd24a65ba.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;453&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/apocalipsis/images/portada-first.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/apocalipsis/images/portada-first.png" type="image/png" medium="image" width="2480" height="3508" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/apocalipsis/images/portada-first_hu_394a730dd24a65ba.png" width="320" height="453" />
+      <media:title type="plain">Apocalipsis - Lo que debe suceder pronto</media:title>
+      <media:description type="plain">La revelación de Jesús Cristo a sus siervos</media:description>
+    </item>
+    <item>
       <title>Daniel - El reino de los hombres, dado y quitado</title>
       <link>https://discipuladocgv.org/courses/daniel/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/daniel/</guid>
-      <description>Una piedra cortada no con manos, y un reino que los santos poseerán</description>
-    </item><item>
+      <description>&lt;p&gt;Una piedra cortada no con manos, y un reino que los santos poseerán&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/daniel/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/daniel/images/portada_hu_638d2756f8bd3cf9.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;414&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Una piedra cortada no con manos, y un reino que los santos poseerán&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/daniel/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/daniel/images/portada_hu_638d2756f8bd3cf9.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;414&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/daniel/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/daniel/images/portada.png" type="image/png" medium="image" width="1103" height="1426" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/daniel/images/portada_hu_638d2756f8bd3cf9.png" width="320" height="414" />
+      <media:title type="plain">Daniel - El reino de los hombres, dado y quitado</media:title>
+      <media:description type="plain">Una piedra cortada no con manos, y un reino que los santos poseerán</media:description>
+    </item>
+    <item>
       <title>Discipulado - Participar con el Constructor</title>
       <link>https://discipuladocgv.org/courses/discipulado-biblico/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/discipulado-biblico/</guid>
-      <description>Hasta que Él venga</description>
-    </item><item>
+      <description>&lt;p&gt;Hasta que Él venga&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/discipulado-biblico/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/discipulado-biblico/images/portada_hu_393d96e62d85bfc.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Hasta que Él venga&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/discipulado-biblico/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/discipulado-biblico/images/portada_hu_393d96e62d85bfc.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/discipulado-biblico/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/discipulado-biblico/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/discipulado-biblico/images/portada_hu_393d96e62d85bfc.png" width="320" height="480" />
+      <media:title type="plain">Discipulado - Participar con el Constructor</media:title>
+      <media:description type="plain">Hasta que Él venga</media:description>
+    </item>
+    <item>
       <title>Efesios</title>
       <link>https://discipuladocgv.org/courses/efesios/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/efesios/</guid>
-      <description>El misterio de Cristo revelado por medio del evangelio</description>
-    </item><item>
+      <description>&lt;p&gt;El misterio de Cristo revelado por medio del evangelio&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/efesios/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/efesios/images/portada_hu_41d77d79b01b71bb.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;427&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;El misterio de Cristo revelado por medio del evangelio&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/efesios/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/efesios/images/portada_hu_41d77d79b01b71bb.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;427&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/efesios/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/efesios/images/portada.png" type="image/png" medium="image" width="1086" height="1448" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/efesios/images/portada_hu_41d77d79b01b71bb.png" width="320" height="427" />
+      <media:title type="plain">Efesios</media:title>
+      <media:description type="plain">El misterio de Cristo revelado por medio del evangelio</media:description>
+    </item>
+    <item>
       <title>El Dios de la Historia</title>
       <link>https://discipuladocgv.org/courses/el-dios-de-la-historia/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/el-dios-de-la-historia/</guid>
-      <description>Un estudio chronológico de la revelación de Dios</description>
-    </item><item>
+      <description>&lt;p&gt;Un estudio chronológico de la revelación de Dios&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/el-dios-de-la-historia/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/el-dios-de-la-historia/images/portada_hu_6355a2e681df8a8c.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Un estudio chronológico de la revelación de Dios&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/el-dios-de-la-historia/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/el-dios-de-la-historia/images/portada_hu_6355a2e681df8a8c.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/el-dios-de-la-historia/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/el-dios-de-la-historia/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/el-dios-de-la-historia/images/portada_hu_6355a2e681df8a8c.png" width="320" height="480" />
+      <media:title type="plain">El Dios de la Historia</media:title>
+      <media:description type="plain">Un estudio chronológico de la revelación de Dios</media:description>
+    </item>
+    <item>
       <title>Filemón</title>
       <link>https://discipuladocgv.org/courses/filemon/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/filemon/</guid>
-      <description>Recíbelo como a mi</description>
-    </item><item>
+      <description>&lt;p&gt;Recíbelo como a mi&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/filemon/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/filemon/images/portada_hu_8d322d23f0032a6.png&#34; alt=&#34;Portada del curso&#34; width=&#34;319&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Recíbelo como a mi&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/filemon/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/filemon/images/portada_hu_8d322d23f0032a6.png&#34; alt=&#34;Portada del curso&#34; width=&#34;319&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/filemon/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/filemon/images/portada.png" type="image/png" medium="image" width="1023" height="1537" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/filemon/images/portada_hu_8d322d23f0032a6.png" width="319" height="480" />
+      <media:title type="plain">Filemón</media:title>
+      <media:description type="plain">Recíbelo como a mi</media:description>
+    </item>
+    <item>
       <title>Filipenses</title>
       <link>https://discipuladocgv.org/courses/filipenses/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/filipenses/</guid>
-      <description>Viviendo lo que ya es verdadero</description>
-    </item><item>
+      <description>&lt;p&gt;Viviendo lo que ya es verdadero&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/filipenses/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/filipenses/images/portada2_hu_ac10c383b50c1714.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Viviendo lo que ya es verdadero&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/filipenses/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/filipenses/images/portada2_hu_ac10c383b50c1714.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/filipenses/images/portada2.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/filipenses/images/portada2.png" type="image/png" medium="image" width="1800" height="2700" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/filipenses/images/portada2_hu_ac10c383b50c1714.png" width="320" height="480" />
+      <media:title type="plain">Filipenses</media:title>
+      <media:description type="plain">Viviendo lo que ya es verdadero</media:description>
+    </item>
+    <item>
       <title>Gálatas</title>
       <link>https://discipuladocgv.org/courses/galatas/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/galatas/</guid>
-      <description>Llamados para libertad</description>
-    </item><item>
+      <description>&lt;p&gt;Llamados para libertad&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/galatas/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/galatas/images/portada_hu_296b4218f622efa7.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Llamados para libertad&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/galatas/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/galatas/images/portada_hu_296b4218f622efa7.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/galatas/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/galatas/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/galatas/images/portada_hu_296b4218f622efa7.png" width="320" height="480" />
+      <media:title type="plain">Gálatas</media:title>
+      <media:description type="plain">Llamados para libertad</media:description>
+    </item>
+    <item>
       <title>Habacuc</title>
       <link>https://discipuladocgv.org/courses/habacuc/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/habacuc/</guid>
-      <description>Haré una obra</description>
-    </item><item>
+      <description>&lt;p&gt;Haré una obra&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/habacuc/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/habacuc/images/portada_hu_4ba78d7a5b9c407d.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Haré una obra&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/habacuc/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/habacuc/images/portada_hu_4ba78d7a5b9c407d.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/habacuc/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/habacuc/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/habacuc/images/portada_hu_4ba78d7a5b9c407d.png" width="320" height="480" />
+      <media:title type="plain">Habacuc</media:title>
+      <media:description type="plain">Haré una obra</media:description>
+    </item>
+    <item>
       <title>Introducción al Griego</title>
       <link>https://discipuladocgv.org/courses/introduccion-al-griego/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/introduccion-al-griego/</guid>
-      <description>Como usar herramientas bíblicas</description>
-    </item><item>
+      <description>&lt;p&gt;Como usar herramientas bíblicas&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/introduccion-al-griego/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/introduccion-al-griego/images/portada_hu_68d7e9eec4215412.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Como usar herramientas bíblicas&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/introduccion-al-griego/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/introduccion-al-griego/images/portada_hu_68d7e9eec4215412.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/introduccion-al-griego/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/introduccion-al-griego/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/introduccion-al-griego/images/portada_hu_68d7e9eec4215412.png" width="320" height="480" />
+      <media:title type="plain">Introducción al Griego</media:title>
+      <media:description type="plain">Como usar herramientas bíblicas</media:description>
+    </item>
+    <item>
       <title>Navegando el Texto</title>
       <link>https://discipuladocgv.org/courses/navegado-el-texto/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/navegado-el-texto/</guid>
-      <description>Como leer, observar y seguir el flujo del texto bíblico</description>
-    </item><item>
+      <description>&lt;p&gt;Como leer, observar y seguir el flujo del texto bíblico&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/navegado-el-texto/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/navegado-el-texto/images/portada_hu_eeb34efec09b20c2.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Como leer, observar y seguir el flujo del texto bíblico&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/navegado-el-texto/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/navegado-el-texto/images/portada_hu_eeb34efec09b20c2.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/navegado-el-texto/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/navegado-el-texto/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/navegado-el-texto/images/portada_hu_eeb34efec09b20c2.png" width="320" height="480" />
+      <media:title type="plain">Navegando el Texto</media:title>
+      <media:description type="plain">Como leer, observar y seguir el flujo del texto bíblico</media:description>
+    </item>
+    <item>
       <title>Romanos 1-8</title>
       <link>https://discipuladocgv.org/courses/romanos1-8/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/romanos1-8/</guid>
-      <description>El Evangelio de Poder</description>
-    </item><item>
+      <description>&lt;p&gt;El Evangelio de Poder&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/romanos1-8/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/romanos1-8/images/portada_hu_f893b0b84e4f0e2a.jpg&#34; alt=&#34;Portada del curso&#34; width=&#34;300&#34; height=&#34;450&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;El Evangelio de Poder&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/romanos1-8/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/romanos1-8/images/portada_hu_f893b0b84e4f0e2a.jpg&#34; alt=&#34;Portada del curso&#34; width=&#34;300&#34; height=&#34;450&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/romanos1-8/images/portada.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://discipuladocgv.org/courses/romanos1-8/images/portada.jpg" type="image/jpeg" medium="image" width="300" height="450" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/romanos1-8/images/portada_hu_f893b0b84e4f0e2a.jpg" width="300" height="450" />
+      <media:title type="plain">Romanos 1-8</media:title>
+      <media:description type="plain">El Evangelio de Poder</media:description>
+    </item>
+    <item>
       <title>Romanos 9-16</title>
       <link>https://discipuladocgv.org/courses/romanos9-16/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/romanos9-16/</guid>
-      <description>CONFIABLE</description>
-    </item><item>
+      <description>&lt;p&gt;CONFIABLE&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/romanos9-16/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/romanos9-16/images/portada_hu_76485f909fbad227.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;CONFIABLE&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/romanos9-16/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/romanos9-16/images/portada_hu_76485f909fbad227.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/romanos9-16/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/romanos9-16/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/romanos9-16/images/portada_hu_76485f909fbad227.png" width="320" height="480" />
+      <media:title type="plain">Romanos 9-16</media:title>
+      <media:description type="plain">CONFIABLE</media:description>
+    </item>
+    <item>
       <title>Santiago</title>
       <link>https://discipuladocgv.org/courses/santiago/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/santiago/</guid>
-      <description>Preción, orientación y plenitúd</description>
-    </item><item>
+      <description>&lt;p&gt;Preción, orientación y plenitúd&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/santiago/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/santiago/images/portada_hu_dfa06acb3d7ff3af.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Preción, orientación y plenitúd&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/santiago/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/santiago/images/portada_hu_dfa06acb3d7ff3af.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;480&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/santiago/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/santiago/images/portada.png" type="image/png" medium="image" width="1024" height="1536" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/santiago/images/portada_hu_dfa06acb3d7ff3af.png" width="320" height="480" />
+      <media:title type="plain">Santiago</media:title>
+      <media:description type="plain">Preción, orientación y plenitúd</media:description>
+    </item>
+    <item>
       <title>Tito - Por esta causa te deje</title>
       <link>https://discipuladocgv.org/courses/tito/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/tito/</guid>
-      <description>Un encargo conforme a la Fe, Verdad, Piedad y Esperanza</description>
-    </item><item>
+      <description>&lt;p&gt;Un encargo conforme a la Fe, Verdad, Piedad y Esperanza&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/tito/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/tito/images/portada_hu_6bce3893fb80b947.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;452&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Un encargo conforme a la Fe, Verdad, Piedad y Esperanza&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/tito/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/tito/images/portada_hu_6bce3893fb80b947.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;452&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/tito/images/portada.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/tito/images/portada.png" type="image/png" medium="image" width="1055" height="1491" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/tito/images/portada_hu_6bce3893fb80b947.png" width="320" height="452" />
+      <media:title type="plain">Tito - Por esta causa te deje</media:title>
+      <media:description type="plain">Un encargo conforme a la Fe, Verdad, Piedad y Esperanza</media:description>
+    </item>
+    <item>
       <title>Zacarias - Y será Jehová por rey</title>
       <link>https://discipuladocgv.org/courses/zacarias/</link>
       <guid isPermaLink="true">https://discipuladocgv.org/courses/zacarias/</guid>
-      <description>Vuélvanse a mí, y yo me volveré a ustedes</description>
+      <description>&lt;p&gt;Vuélvanse a mí, y yo me volveré a ustedes&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/zacarias/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/zacarias/images/Zacarias-portada-oscura_hu_67732567d9a6081b.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;414&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;p&gt;Vuélvanse a mí, y yo me volveré a ustedes&lt;/p&gt;&lt;p&gt;&lt;a href=&#34;https://discipuladocgv.org/courses/zacarias/&#34;&gt;&lt;img src=&#34;https://discipuladocgv.org/courses/zacarias/images/Zacarias-portada-oscura_hu_67732567d9a6081b.png&#34; alt=&#34;Portada del curso&#34; width=&#34;320&#34; height=&#34;414&#34; /&gt;&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://discipuladocgv.org/courses/zacarias/images/Zacarias-portada-oscura.png" length="0" type="image/png" />
+      <media:content url="https://discipuladocgv.org/courses/zacarias/images/Zacarias-portada-oscura.png" type="image/png" medium="image" width="2550" height="3300" />
+      <media:thumbnail url="https://discipuladocgv.org/courses/zacarias/images/Zacarias-portada-oscura_hu_67732567d9a6081b.png" width="320" height="414" />
+      <media:title type="plain">Zacarias - Y será Jehová por rey</media:title>
+      <media:description type="plain">Vuélvanse a mí, y yo me volveré a ustedes</media:description>
     </item>
   </channel>
 </rss>

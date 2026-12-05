@@ -1,8 +1,11 @@
 {{- $html := .OutputFormats.Get "HTML" -}}
 {{- $rss := .OutputFormats.Get "RSS" -}}
-{{- $courses := .Pages.ByTitle -}}
+{{- $courses := .Pages.ByWeight -}}
 {{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:media="http://search.yahoo.com/mrss/">
   <channel>
     <title>Cursos de Discipulado CGV</title>
     <link>{{ $html.Permalink }}</link>
@@ -12,12 +15,39 @@
     <atom:link href="{{ $rss.Permalink }}" rel="self" type="application/rss+xml" />
     {{- range $courses }}
       {{- $courseHTML := .OutputFormats.Get "HTML" -}}
+      {{- $courseTitle := .Title -}}
       {{- $courseDescription := .Description | default .Params.proposito | default "Material bíblico de Discipulado CGV." -}}
+      {{- $cover := .Resources.GetMatch "images/*portada*" -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*cover*" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*.jpg" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*.jpeg" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*.png" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "*portada*" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "*cover*" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "*.jpg" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "*.jpeg" }}{{ end -}}
+      {{- if not $cover }}{{ $cover = .Resources.GetMatch "*.png" }}{{ end -}}
+      {{- $thumbnail := $cover -}}
+      {{- with $cover }}{{ $thumbnail = .Fit "320x480" }}{{ end -}}
+      {{- $descriptionHTML := printf "<p>%s</p>" ($courseDescription | transform.HTMLEscape) -}}
+      {{- with $thumbnail -}}
+        {{- $descriptionHTML = printf "%s<p><a href=\"%s\"><img src=\"%s\" alt=\"Portada del curso\" width=\"%d\" height=\"%d\" /></a></p>" $descriptionHTML $courseHTML.Permalink .Permalink .Width .Height -}}
+      {{- end }}
     <item>
       <title>{{ .Title | transform.XMLEscape | safeHTML }}</title>
       <link>{{ $courseHTML.Permalink }}</link>
       <guid isPermaLink="true">{{ $courseHTML.Permalink }}</guid>
-      <description>{{ $courseDescription | transform.XMLEscape | safeHTML }}</description>
+      <description>{{ $descriptionHTML | transform.XMLEscape | safeHTML }}</description>
+      <content:encoded>{{ $descriptionHTML | transform.XMLEscape | safeHTML }}</content:encoded>
+      {{- with $cover }}
+      <enclosure url="{{ .Permalink }}" length="0" type="{{ .MediaType.Type }}" />
+      <media:content url="{{ .Permalink }}" type="{{ .MediaType.Type }}" medium="image" width="{{ .Width }}" height="{{ .Height }}" />
+      {{- with $thumbnail }}
+      <media:thumbnail url="{{ .Permalink }}" width="{{ .Width }}" height="{{ .Height }}" />
+      {{- end }}
+      <media:title type="plain">{{ $courseTitle | transform.XMLEscape | safeHTML }}</media:title>
+      <media:description type="plain">{{ $courseDescription | transform.XMLEscape | safeHTML }}</media:description>
+      {{- end }}
     </item>
     {{- end }}
   </channel>

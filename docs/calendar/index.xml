@@ -6,7 +6,7 @@
     <description>Suscríbete al calendario oficial de CGV para recibir actividades, clases y fechas importantes.</description>
     <generator>Hugo</generator>
     <language>es</language>
-    <lastBuildDate>Fri, 04 Dec 2026 15:20:00 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:29:09 &#43;0000</lastBuildDate>
     <atom:link href="https://discipuladocgv.org/calendar/index.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://p54-caldav.icloud.com/published/2/MTY3NDIzMTYyMTY3NDIzMdBOvOTUrbZbWBqHXXiuULFjPrxayuX0eUohjEdWPBws13Qoi81g0ZLn2JJjznb7xvDkFvO9fY5fqrnNQwrer9Y" rel="related" type="text/calendar" title="Suscripción iCalendar de CGV" /><item>
       <title>John Wry&#39;s Zoom Meeting</title>
@@ -33,10 +33,10 @@
       <pubDate>Wed, 25 Nov 2026 05:17:03 &#43;0000</pubDate>
       <description>Fecha: 23/11/2026 · 09:00 · America/Toronto</description>
     </item><item>
-      <title>INICIO DE CLASES</title>
+      <title>Início de clases IBM Tupiza</title>
       <link>https://discipuladocgv.org/calendar/</link>
       <guid isPermaLink="false">cgv-calendar:b8b4e1b574f5fc53abaea701:0</guid>
-      <pubDate>Thu, 03 Dec 2026 20:57:41 &#43;0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 18:29:09 &#43;0000</pubDate>
       <description>Fecha: 08/02/2027 · 09:00 · America/Toronto</description>
     </item>
   </channel>

@@ -12,7 +12,6 @@
       <h1>{{ .Title }}</h1>
       <p class="article-deck">{{ $deck }}</p>
       <p class="article-byline">Por <strong>{{ .Params.authorName }}</strong>{{ with .Params.authorRole }} · {{ . }}{{ end }}</p>
-      {{ with .OutputFormats.Get "RSS" }}<a class="article-single-rss" href="{{ .RelPermalink }}"><i class="fas fa-rss" aria-hidden="true"></i> RSS de este artículo</a>{{ end }}
     </header>
     {{- with .Params.heroImage }}
       <figure class="article-author-photo">

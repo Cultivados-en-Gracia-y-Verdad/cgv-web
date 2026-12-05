@@ -12,6 +12,7 @@
       <h1>{{ .Title }}</h1>
       <p class="article-deck">{{ $deck }}</p>
       <p class="article-byline">Por <strong>{{ .Params.authorName }}</strong>{{ with .Params.authorRole }} · {{ . }}{{ end }}</p>
+      <a class="article-single-rss" href="/articulos/index.xml"><i class="fas fa-rss" aria-hidden="true"></i> RSS de Artículo del mes</a>
     </header>
     {{- with .Params.heroImage }}
       <figure class="article-author-photo">

@@ -56,7 +56,11 @@
 {{ with .OutputFormats.Get "RSS" }}
 <link rel="alternate" href="{{ .Permalink }}" type="application/rss+xml" title="{{ $.Title }} — RSS">
 {{ else }}
+{{ if eq .Type "articulos" }}
+<link rel="alternate" href="{{ "/articulos/index.xml" | absURL }}" type="application/rss+xml" title="Artículo del mes — RSS">
+{{ else }}
 <link rel="alternate" href="{{ "/index.xml" | absURL }}" type="application/rss+xml" title="{{ .Site.Title }} — RSS">
+{{ end }}
 {{ end }}
 
 <!-- Facebook OpenGraph tags -->

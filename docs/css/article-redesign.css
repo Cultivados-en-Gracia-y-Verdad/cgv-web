@@ -40,6 +40,24 @@
   font-size: 19px;
 }
 
+.article-single-rss {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  padding: 10px 15px;
+  border: 1px solid #39713d;
+  border-radius: 8px;
+  color: #285d31 !important;
+  font: 800 16px/1.2 Arial, Helvetica, sans-serif;
+  text-decoration: none !important;
+}
+
+.article-single-rss:hover,
+.article-single-rss:focus {
+  background: #edf5e9;
+}
+
 .article-author-photo {
   margin: 25px 0 0;
   text-align: center;

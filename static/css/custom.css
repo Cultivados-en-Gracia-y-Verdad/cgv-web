@@ -272,3 +272,16 @@ li {
   max-height: none;
   object-fit: contain;
 }
+
+/* Give long-form article text a comfortable reading inset. */
+.article-page .article-body {
+  box-sizing: border-box;
+  max-width: 820px;
+  padding: 36px 42px;
+}
+
+@media (max-width: 760px) {
+  .article-page .article-body {
+    padding: 24px 12px;
+  }
+}

@@ -20,9 +20,9 @@ También puede escuchar Radio CGV aquí: [welove.radio/radio/cgv](https://welove
 
 ## Comentarios y chat en vivo
 
-Los comentarios sobre lo que está sonando y el chat en vivo con otros oyentes suceden en nuestro canal de Telegram: cada canción nueva abre su propio hilo de conversación.
+Los comentarios sobre lo que está sonando y el chat en vivo con otros oyentes suceden en nuestro grupo de Telegram: cada canción nueva abre su propio hilo de conversación.
 
-<p><a href="https://t.me/cgvradio" target="_blank" rel="noopener">Unirse al canal de Telegram de Radio CGV →</a></p>
+<p><a href="https://t.me/+_Ti35V8YAGY3ODJh" target="_blank" rel="noopener">Unirse al grupo de Telegram de Radio CGV →</a></p>
 
 <div id="cgv-radio-chat"></div>
 

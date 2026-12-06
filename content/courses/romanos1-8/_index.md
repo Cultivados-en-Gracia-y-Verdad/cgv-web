@@ -1,6 +1,7 @@
 ---
 title: "Romanos 1-8"
-description: "El Evangelio de Poder"
+layout: single
+subtitle: "El Evangelio de Poder"
 
 weight: 1
 orden: 1

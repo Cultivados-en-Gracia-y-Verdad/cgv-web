@@ -54,12 +54,6 @@
           {{ if not $cover }}{{ $cover = .Resources.GetMatch "*.jpeg" }}{{ end }}
           {{ if not $cover }}{{ $cover = .Resources.GetMatch "*.png" }}{{ end }}
 
-          {{ $alumno := .Resources.GetMatch "*alumno*.pdf" }}
-          {{ if not $alumno }}{{ $alumno = .Resources.GetMatch "*Alumno*.pdf" }}{{ end }}
-
-          {{ $maestro := .Resources.GetMatch "*maestro*.pdf" }}
-          {{ if not $maestro }}{{ $maestro = .Resources.GetMatch "*Maestro*.pdf" }}{{ end }}
-
           <article class="cgv-course-card">
 
             <a href="{{ .RelPermalink }}" class="cgv-course-cover">
@@ -71,29 +65,11 @@
             </a>
 
             <div class="cgv-course-card-body">
-              <p class="cgv-course-meta">
-                {{ with .Params.orden }}Curso {{ . }}{{ else }}Currículo CGV{{ end }}
-              </p>
-
               <h2>
                 <a href="{{ .RelPermalink }}">{{ .Title }}</a>
               </h2>
 
-              <p>{{ .Params.description }}</p>
-
-              <div class="cgv-download-row">
-                {{ if $alumno }}
-                  <a class="btn btn-template-main" href="{{ $alumno.RelPermalink }}">
-                    Manual del Alumno
-                  </a>
-                {{ end }}
-
-                {{ if $maestro }}
-                  <a class="btn btn-template-main cgv-btn-outline" href="{{ $maestro.RelPermalink }}">
-                    Manual del Maestro
-                  </a>
-                {{ end }}
-              </div>
+              <p>{{ .Params.subtitle }}</p>
             </div>
 
           </article>

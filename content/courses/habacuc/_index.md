@@ -1,6 +1,7 @@
 ---
 title: "Habacuc"
-description: "Haré una obra"
+layout: single
+subtitle: "Haré una obra"
 
 weight: 1
 orden: 1

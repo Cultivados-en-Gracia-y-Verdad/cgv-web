@@ -1,5 +1,7 @@
 ---
-title: "Discipulado - Participar con el Constructor"
+title: "Discipulado"
+layout: single
+subtitle: "Participar con el Constructor"
 description: "Hasta que Él venga"
 
 weight: 1

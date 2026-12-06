@@ -1,6 +1,7 @@
 ---
 title: "Gálatas"
-description: "Llamados para libertad"
+layout: single
+subtitle: "Llamados para libertad"
 
 weight: 1
 orden: 1

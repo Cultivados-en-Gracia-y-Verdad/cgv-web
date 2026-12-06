@@ -1,5 +1,7 @@
 ---
-title: "1 Pedro - Extranjeros con herencia"
+title: "1 Pedro"
+layout: single
+subtitle: "Extranjeros con herencia"
 description: "Una carta a creyentes dispersos que sufren por hacer el bien"
 
 weight: 1

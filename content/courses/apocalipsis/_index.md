@@ -1,5 +1,7 @@
 ---
-title: "Apocalipsis - Lo que debe suceder pronto"
+title: "Apocalipsis"
+layout: single
+subtitle: "Lo que debe suceder pronto"
 description: "La revelación de Jesús Cristo a sus siervos"
 
 weight: 1

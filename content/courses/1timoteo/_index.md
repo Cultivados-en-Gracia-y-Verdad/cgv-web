@@ -1,6 +1,7 @@
 ---
 title: "1 Timoteo"
-description: "La Iglesia del Dios Vivo"
+layout: single
+subtitle: "La Iglesia del Dios Vivo"
 
 weight: 1
 orden: 1

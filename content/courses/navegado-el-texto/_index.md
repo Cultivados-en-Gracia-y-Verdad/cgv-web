@@ -1,6 +1,7 @@
 ---
 title: "Navegando el Texto"
-description: "Como leer, observar y seguir el flujo del texto bíblico"
+layout: single
+subtitle: "Como leer, observar y seguir el flujo del texto bíblico"
 
 weight: 1
 orden: 1

@@ -16,7 +16,7 @@
     {{- range $courses }}
       {{- $courseHTML := .OutputFormats.Get "HTML" -}}
       {{- $courseTitle := .Title -}}
-      {{- $courseDescription := .Description | default .Params.proposito | default "Material bíblico de Discipulado CGV." -}}
+      {{- $courseDescription := .Params.subtitle | default .Params.proposito | default "Material bíblico de Discipulado CGV." -}}
       {{- $cover := .Resources.GetMatch "images/*portada*" -}}
       {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*cover*" }}{{ end -}}
       {{- if not $cover }}{{ $cover = .Resources.GetMatch "images/*.jpg" }}{{ end -}}

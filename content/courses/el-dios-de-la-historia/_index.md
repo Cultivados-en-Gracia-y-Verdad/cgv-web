@@ -1,6 +1,7 @@
 ---
 title: "El Dios de la Historia"
-description: "Un estudio chronológico de la revelación de Dios"
+layout: single
+subtitle: "Un estudio chronológico de la revelación de Dios"
 
 weight: 1
 orden: 1

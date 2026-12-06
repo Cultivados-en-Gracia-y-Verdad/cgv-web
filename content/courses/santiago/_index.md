@@ -1,6 +1,7 @@
 ---
 title: "Santiago"
-description: "Preción, orientación y plenitúd"
+layout: single
+subtitle: "Preción, orientación y plenitúd"
 
 weight: 1
 orden: 1

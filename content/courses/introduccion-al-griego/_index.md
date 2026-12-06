@@ -1,6 +1,7 @@
 ---
 title: "Introducción al Griego"
-description: "Como usar herramientas bíblicas"
+layout: single
+subtitle: "Como usar herramientas bíblicas"
 
 weight: 1
 orden: 1

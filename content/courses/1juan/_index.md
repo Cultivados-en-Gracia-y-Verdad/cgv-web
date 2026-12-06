@@ -1,5 +1,7 @@
 ---
-title: "1 Juan - Llamados a la comunión"
+title: "1 Juan"
+layout: single
+subtitle: "Llamados a la comunión"
 description: "Participando en La Vida"
 
 weight: 1

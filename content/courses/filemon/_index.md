@@ -1,6 +1,7 @@
 ---
 title: "Filemón"
-description: "Recíbelo como a mi"
+layout: single
+subtitle: "Recíbelo como a mi"
 
 weight: 1
 orden: 1

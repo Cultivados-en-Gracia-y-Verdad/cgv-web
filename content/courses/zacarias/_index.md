@@ -1,5 +1,7 @@
 ---
-title: "Zacarias - Y será Jehová por rey"
+title: "Zacarias"
+layout: single
+subtitle: "Y será Jehová por rey"
 description: "Vuélvanse a mí, y yo me volveré a ustedes"
 
 weight: 1

@@ -46,18 +46,17 @@
 
         <article class="col-md-8">
 
-          <p class="cgv-course-meta">
-            {{ with .Params.orden }}
-              Curso {{ . }}
-            {{ else }}
-              Currículo CGV
-            {{ end }}
-          </p>
-
           <h1 class="cgv-single-title">{{ .Title }}</h1>
 
-          {{ with .Params.description }}
+          {{ with .Params.subtitle }}
             <p class="cgv-single-description">{{ . }}</p>
+          {{ end }}
+
+          {{ with .Params.description }}
+            <section class="cgv-course-description">
+              <h2>Descripción</h2>
+              <p>{{ . }}</p>
+            </section>
           {{ end }}
 
           <section class="cgv-course-facts">

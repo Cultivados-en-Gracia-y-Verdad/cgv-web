@@ -1,6 +1,7 @@
 ---
 title: "Romanos 9-16"
-description: "CONFIABLE"
+layout: single
+subtitle: "CONFIABLE"
 
 weight: 1
 orden: 1

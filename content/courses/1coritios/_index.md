@@ -1,6 +1,7 @@
 ---
 title: "1 Corintios"
-description: "La Iglesia Espiritual - según sí mismos"
+layout: single
+subtitle: "La Iglesia Espiritual - según sí mismos"
 
 weight: 1
 orden: 1

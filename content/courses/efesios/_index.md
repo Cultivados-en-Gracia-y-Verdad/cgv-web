@@ -1,6 +1,7 @@
 ---
 title: "Efesios"
-description: "El misterio de Cristo revelado por medio del evangelio"
+layout: single
+subtitle: "El misterio de Cristo revelado por medio del evangelio"
 
 weight: 1
 orden: 1

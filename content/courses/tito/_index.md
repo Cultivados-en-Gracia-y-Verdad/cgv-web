@@ -1,5 +1,7 @@
 ---
-title: "Tito - Por esta causa te deje"
+title: "Tito"
+layout: single
+subtitle: "Por esta causa te deje"
 description: "Un encargo conforme a la Fe, Verdad, Piedad y Esperanza"
 
 weight: 1

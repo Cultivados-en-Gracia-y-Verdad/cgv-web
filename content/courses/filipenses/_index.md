@@ -1,6 +1,7 @@
 ---
 title: "Filipenses"
-description: "Viviendo lo que ya es verdadero"
+layout: single
+subtitle: "Viviendo lo que ya es verdadero"
 
 weight: 1
 orden: 1

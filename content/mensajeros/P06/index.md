@@ -26,7 +26,7 @@
   ],
   "fundingLabel": "Ahora que sabes quién soy, y a qué me dedico, puedes apoyar financieramente a través del código QR o el contacto, o poniéndote en contacto conmigo 65349090.",
   "fundingUrl": "",
-  "fundingImage": "/img/mensajeros/p06/2216d982-ef33-47ad-80e8-73064a552387.jpg",
+  "fundingImage": "/img/mensajeros/p06/bbe53f9f-8bfd-47e6-aa5e-81c2b7bb9169.jpg",
   "heroImage": "/img/mensajeros/p06/ad513133-d087-49ad-bf2f-1876ee463541.png",
   "socialImage": "/img/mensajeros/p06/perfil-compartir.jpg",
   "banner": "img/mensajeros/p06/perfil-compartir.jpg",
@@ -68,7 +68,7 @@
       "credit": "No lo sé "
     }
   ],
-  "publishedAt": "2026-12-04T17:10:52.555Z",
-  "date": "2026-12-04T17:10:52.555Z",
-  "lastmod": "2026-12-04T17:10:52.555Z"
+  "publishedAt": "2026-12-14T17:32:46.454Z",
+  "date": "2026-12-14T17:32:46.454Z",
+  "lastmod": "2026-12-14T17:32:46.454Z"
 }

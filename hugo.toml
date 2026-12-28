@@ -62,6 +62,12 @@ enableRobotsTXT = true
     weight = 1
 
 [[menu.main]]
+    name = "Nuestra historia e identidad"
+    url = "/historia/"
+    parent = "cgv"
+    weight = 2
+
+[[menu.main]]
     name = "Currículo"
     identifier = "curriculo"
     url = "/curriculo/"

@@ -12,6 +12,8 @@ Nuestro deseo es ayudar a las iglesias a formar discípulos, maestros y futuros 
 
 El objetivo no es crear dependencia de CGV. Queremos servir a las iglesias durante un tiempo de desarrollo e implementación para que, con el tiempo, puedan continuar esta labor por sí mismas: enseñando la Palabra de Dios, formando a otros discípulos y levantando futuros líderes dentro del cuerpo de Cristo.
 
+**[Nuestra historia e identidad](/historia/)**
+
 # Nuestra fe: el evangelio de la gracia de Dios
 
 El fundamento de nuestra fe es Jesucristo. Creemos el evangelio que anuncia lo que Dios ha hecho por nosotros mediante su Hijo. En él encontramos el perdón de nuestros pecados, la vida eterna y la gracia que nos sostiene cada día. Este mensaje nos ha sido confiado para que lo anunciemos fielmente, sin cambiar su contenido.

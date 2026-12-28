@@ -204,6 +204,10 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url><url>
+    <loc>https://discipuladocgv.org/historia/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url><url>
     <loc>https://discipuladocgv.org/radio/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

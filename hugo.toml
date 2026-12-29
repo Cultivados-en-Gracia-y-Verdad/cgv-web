@@ -3,6 +3,7 @@ locale = 'es'
 title = 'Discipulado CGV'
 theme = "hugo-universal-theme"
 PublishDir = "docs"
+enableRobotsTXT = true
 defaultContentLanguage = "es"
 ShowBreadCrumbs = "true"
 disqusShortname = "cgv"
@@ -28,7 +29,6 @@ ignoreFiles = ['content[/\\]obreros[/\\]field-report[/\\]']
  
 pluralizelisttitles = false
 enableInlineShortcodes = true
-enableRobotsTXT = true
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
@@ -97,7 +97,7 @@ enableRobotsTXT = true
 
 [[menu.main]]
     name = "ROOTS"
-    url = "/ROOTS/"
+    url = "/roots/"
     parent = "curriculo"
     weight = 3
 

@@ -1,0 +1,26 @@
+{{- /* Keep the ministry, the website and the radio service distinct. */ -}}
+{{- $root := .origin -}}
+{{- $org := dict "@type" "Organization" "@id" (print $root "/#cgv") "name" "Cultivados en Gracia y Verdad" "url" (print $root "/") -}}
+{{- $ref := dict "@id" (print $root "/#cgv") -}}
+{{- $site := dict "@type" "WebSite" "@id" (print $root "/#website") "url" (print $root "/") "name" "Cultivados en Gracia y Verdad" "alternateName" (slice "Discipulado CGV" "CGV") "publisher" $ref "inLanguage" "es" -}}
+{{- $kind := "WebPage" -}}
+{{- if in (slice "/nosotros/" "/historia/") .path }}{{ $kind = "AboutPage" }}{{ end -}}
+{{- if eq .path "/courses/" }}{{ $kind = "CollectionPage" }}{{ end -}}
+{{- if in (slice "/" "/nosotros/" "/historia/") .path -}}
+  {{- $org = merge $org (dict
+      "alternateName" (slice "CGV" "Discipulado CGV")
+      "description" "Ministerio cristiano de Bolivia que ayuda a las iglesias locales a formar discípulos de Jesucristo mediante el estudio de la Biblia."
+      "logo" (print $root "/img/cgv-logo.jpg")
+      "foundingDate" "2025-10-12"
+      "founder" (dict "@type" "Person" "name" "John Wry")
+      "foundingLocation" (dict "@type" "Country" "name" "Bolivia")
+      "mainEntityOfPage" (print $root "/nosotros/")) -}}
+{{- end -}}
+{{- $page := dict "@type" $kind "@id" (print .url "#webpage") "name" .title "url" .url "description" .description "inLanguage" "es" "publisher" $ref "isPartOf" (dict "@id" (print $root "/#website")) -}}
+{{- if or (eq .path "/") (eq $kind "AboutPage") -}}
+  {{- $page = merge $page (dict "mainEntity" $ref) -}}
+{{- else if eq .path "/radio/" -}}
+  {{- $radio := dict "@type" "Service" "@id" (print .url "#radio") "name" "Radio CGV" "serviceType" "Radio cristiana por internet" "provider" $ref "url" .url -}}
+  {{- $page = merge $page (dict "mainEntity" $radio) -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" (slice $org $site $page) | jsonify | safeJS }}</script>

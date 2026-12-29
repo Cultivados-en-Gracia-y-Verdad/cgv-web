@@ -2,7 +2,7 @@
 <meta name="robots" content="all,follow">
 <meta name="googlebot" content="index,follow,snippet,archive">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-{{ $title_plain := .Title | markdownify | plainify }}
+{{ $title_plain := .Params.seotitle | default .Title | markdownify | plainify }}
 <title>{{ $title_plain }}</title>
 <meta name="author" content="{{ .Param "author" }}" />
 {{ $keywords := .Site.Params.defaultKeywords | default (slice "" | first 0) }}
@@ -12,9 +12,18 @@
 <meta name="keywords" content="{{ delimit (uniq $keywords) ", " }}">
 {{ end }}
 {{ $page_description := .Params.subtitle | default .Description }}
+{{ if .Params.seotitle }}{{ $page_description = .Description }}{{ end }}
 {{ $description_plain := default .Site.Params.defaultDescription $page_description | markdownify | plainify }}
 <meta name="description" content="{{ $description_plain }}">
 
+{{ $publicOrigin := strings.TrimSuffix "/" .Site.Params.public_site_origin }}
+{{ $canonical := printf "%s%s" $publicOrigin .RelPermalink }}
+{{ if ne .Kind "404" }}
+<link rel="canonical" href="{{ $canonical }}">
+{{ end }}
+{{ if .Params.seotitle }}
+{{ partial "cgv-identity.html" (dict "origin" $publicOrigin "url" $canonical "path" .RelPermalink "title" $title_plain "description" $description_plain) }}
+{{ end }}
 {{ hugo.Generator }}
 
 <!-- Font -->
@@ -67,11 +76,10 @@
 <!-- Facebook OpenGraph tags -->
 {{ $is_blog := and (eq .Type "blog") (eq .Kind "page") }}
 {{ $is_mensajero := and (eq .Type "mensajeros") (eq .Kind "page") }}
-{{ $share_url := .Permalink }}
-{{ if $is_mensajero }}{{ $public_origin := strings.TrimSuffix "/" (.Site.Params.public_site_origin | default "https://www.discipuladocgv.org") }}{{ $share_url = printf "%s%s" $public_origin .RelPermalink }}{{ end }}
+{{ $share_url := $canonical }}
 {{ $has_image :=  isset .Params "banner" }}
 {{ $image := cond $has_image .Params.banner (.Site.Params.default_sharing_image | default .Site.Params.logo | default "img/cgv-logo.jpg") }}
-{{ $sharing_image := $image | absURL }}
+{{ $sharing_image := replace ($image | absURL) .Site.BaseURL (print $publicOrigin "/") }}
 {{ $is_valid_image := print "static/" $image | fileExists }}
 {{ if $is_valid_image }}
 {{ $image_ext := path.Ext $image }}

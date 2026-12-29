@@ -1,10 +1,12 @@
 ---
+seotitle: "ROOTS | Cómo estudiamos la Biblia en CGV"
+description: "Con el método ROOTS de CGV aprendemos a observar las palabras, seguir el argumento del autor y leer cada pasaje bíblico en su contexto."
 title: "ROOTS"
 ---
 
 ## Permitir que la Escritura hable
 
-ROOTS existe para ayudar a creyentes a disminuir la velocidad, observar cuidadosamente el texto bíblico y permitir que la Escritura comunique su propio mensaje.
+ROOTS es el método de observación bíblica que utilizamos en [Cultivados en Gracia y Verdad (CGV)](/nosotros/). Leemos cada pasaje en su contexto, observamos las palabras y seguimos el argumento del autor antes de explicar lo que enseña.
 
 No busca imponer estructuras teológicas sobre el texto ni promover un sistema de interpretación particular. El propósito es aprender a prestar atención a lo que el texto realmente dice.
 

@@ -1,10 +1,12 @@
 ---
+seotitle: "Cómo usar el currículo de CGV en la iglesia local"
+description: "Cada congregación puede adaptar el ritmo de los cursos de CGV a sus necesidades. Conoce cómo organizar la formación bíblica y preparar a nuevos maestros."
 title: "Implementación"
 ---
 
-## Implementación dentro de la iglesia local
+# Cómo implementar el currículo de CGV {#implementación-dentro-de-la-iglesia-local}
 
-CGV ha sido diseñado para servir a iglesias locales que desean desarrollar espacios intencionales de formación bíblica y discipulado.
+En Cultivados en Gracia y Verdad (CGV) acompañamos a las iglesias que desean organizar la formación de discípulos y preparar a sus propios maestros. Cada iglesia elige cómo adaptar el [recorrido de 24 cursos](/curriculo/) a su congregación.
 
 El currículo no busca reemplazar la vida normal de la iglesia, sino funcionar como una herramienta que ayude a la iglesia a desarrollar hacedores de discípulos dentro de su propio contexto.
 

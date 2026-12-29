@@ -1,9 +1,13 @@
 ---
+seotitle: "Orientación para postulantes | CGV 2026"
+description: "Instrucciones para el ciclo de marzo de 2026. Consulta con CGV las fechas y los requisitos del próximo ciclo."
 Title: "Empieza"
 date: 2023-08-30T21:08:15-04:00
 draft: false
 banner: "/img/banners/banner-6.jpg"
 ---
+
+**Ciclo 2026.** Estas instrucciones corresponden al ciclo de marzo de 2026. Para consultar los requisitos del próximo ciclo, [contacta a CGV](/contacto/).
 
 ¡Nos alegra mucho tu deseo de estudiar con nosotros!
 

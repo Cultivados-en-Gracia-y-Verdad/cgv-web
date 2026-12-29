@@ -1,12 +1,14 @@
 ---
+seotitle: "Radio CGV en vivo | Cultivados en Gracia y Verdad"
+description: "Escucha Radio CGV, la emisora cristiana de Cultivados en Gracia y Verdad. Conoce nuestra enseñanza bíblica diaria y cómo seleccionamos la música."
 title: "Radio CGV"
 ---
 
-## Enseñanza bíblica diaria
+# Radio CGV en vivo {#enseñanza-bíblica-diaria}
 
-Radio CGV transmite enseñanza bíblica diaria como una extensión sencilla del deseo de servir a la iglesia local.
+**Radio CGV** es la emisora de [Cultivados en Gracia y Verdad](/nosotros/), un ministerio cristiano de Bolivia. Transmitimos música y enseñanza bíblica diaria por internet.
 
-No pretende ocupar el centro del sitio, sino ofrecer un medio adicional para escuchar enseñanza bíblica y acompañar la formación continua de creyentes.
+Los estudios bíblicos acompañan a quienes desean seguir aprendiendo durante la semana y compartir lo aprendido en su iglesia local.
 
 ## Escuchar Radio CGV
 

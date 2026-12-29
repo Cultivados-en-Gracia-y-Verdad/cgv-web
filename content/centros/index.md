@@ -1,10 +1,12 @@
 ---
+seotitle: "Centros de capacitación de CGV en Cochabamba y Tupiza"
+description: "Conoce las iglesias que dirigen centros de capacitación en Bolivia y cómo utilizan el currículo de CGV para formar discípulos y preparar maestros."
 title: "Centros de Capacitación"
 ---
 
-## Centros dirigidos por la iglesia local
+# Centros de capacitación de CGV {#centros-dirigidos-por-la-iglesia-local}
 
-CGV existe para servir a iglesias locales mediante formación bíblica seria, discipulado intencional y acompañamiento dentro del contexto de la iglesia local.
+En Bolivia, la Iglesia Yo Soy de Cochabamba y la Iglesia Bíblica Misionera de Tupiza dirigen sus propios centros de capacitación con el [currículo de Cultivados en Gracia y Verdad (CGV)](/curriculo/).
 
 Los Centros de Capacitación no buscan reemplazar la vida de la iglesia. Buscan ayudar a la iglesia a desarrollar espacios intencionales de formación bíblica dentro de su propio contexto.
 
@@ -47,4 +49,4 @@ Los Centros de Capacitación funcionan como espacios donde iglesias locales pued
 - Ver el [Camino Sugerido de Formación](/curriculo/)
 - Explorar los [Materiales del currículo](/courses/)
 - Leer sobre la [Implementación](/implementacion/)
-- Conocer cómo [ROOTS](/ROOTS/) ayuda a observar cuidadosamente la Escritura
+- Conocer cómo [ROOTS](/roots/) ayuda a observar cuidadosamente la Escritura

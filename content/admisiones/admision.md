@@ -1,4 +1,6 @@
 ---
+seotitle: "Requisitos de admisión | CGV 2026"
+description: "Instrucciones para el ciclo de marzo de 2026. Consulta con CGV las fechas y los requisitos del próximo ciclo."
 title: "Admisiones"
 date: 2023-08-27T22:30:27-04:00
 draft: false
@@ -6,6 +8,8 @@ layout: "admisiones"
 summary: admisiones
 banner: "/img/banners/banner-3.jpg"
 ---
+
+**Ciclo 2026.** Estas instrucciones corresponden al ciclo de marzo de 2026. Para consultar los requisitos del próximo ciclo, [contacta a CGV](/contacto/).
 
 #  Proceso de Inscripción
 

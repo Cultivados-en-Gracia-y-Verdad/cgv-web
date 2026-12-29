@@ -1,4 +1,6 @@
 ---
+seotitle: "Plan de estudios de CGV para 2026 | Formación bíblica"
+description: "Consulta las materias del ciclo 2026 de Cultivados en Gracia y Verdad y accede al recorrido sugerido de formación bíblica para las iglesias."
 type: "plan-de-estudios"
 Title: "Plan de Estudios"
 date: 2025-09-23
@@ -6,6 +8,8 @@ draft: false
 ---
 
 # Plan de Estudios CGV 2026
+
+Para conocer el programa que proponemos a las iglesias, consulta el [recorrido de 24 cursos](/curriculo/).
 
 ## 1. En Camino a Emaús
 

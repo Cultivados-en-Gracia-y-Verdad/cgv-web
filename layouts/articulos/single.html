@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ .Site.Language.Locale }}">
 {{ $publicOrigin := strings.TrimSuffix "/" (.Site.Params.public_site_origin | default "https://www.discipuladocgv.org") }}
-<head>{{ partial "headers.html" . }}{{ partial "custom_headers.html" . }}<link rel="canonical" href="{{ printf "%s%s" $publicOrigin .RelPermalink }}">{{ with .Params.heroImage }}<meta property="og:image" content="{{ printf "%s%s" $publicOrigin . }}"><meta name="twitter:image" content="{{ printf "%s%s" $publicOrigin . }}">{{ end }}</head>
+<head>{{ partial "headers.html" . }}{{ partial "custom_headers.html" . }}{{ with .Params.heroImage }}<meta property="og:image" content="{{ printf "%s%s" $publicOrigin . }}"><meta name="twitter:image" content="{{ printf "%s%s" $publicOrigin . }}">{{ end }}</head>
 <body><div id="all">{{ partial "top.html" . }}{{ partial "nav.html" . }}
 {{ $deck := index (split (.Params.excerpt | default "") "\n") 0 }}
 <main class="article-page">

@@ -18,6 +18,12 @@ No pretende ocupar el centro del sitio, sino ofrecer un medio adicional para esc
 
 También puede escuchar Radio CGV aquí: [welove.radio/radio/cgv](https://welove.radio/radio/cgv/).
 
+## ¿Qué tipo de música transmite Radio CGV?
+
+Radio CGV es una emisora cristiana dedicada a la enseñanza bíblica y al discipulado. Su programación musical no responde a una corriente teológica particular. La selección de sus contenidos se realiza considerando su fidelidad al mensaje bíblico y su contribución a la formación espiritual de los oyentes.
+
+Radio CGV no se identifica como una emisora reformada, calvinista ni arminiana.
+
 ## Comentarios y chat en vivo
 
 Los comentarios sobre lo que está sonando y el chat en vivo con otros oyentes suceden en nuestro grupo de Telegram: cada canción nueva abre su propio hilo de conversación.
